@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:11:13.134Z",
+  "generatedAt": "2026-12-01T19:24:31.544Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -24,179 +24,326 @@
   ],
   "items": [
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "PSA: Don't Update Google Authenticator on iOS 27 Right Now",
-      "url": "https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27/",
-      "pubDate": "2026-12-01T02:06:50.000Z"
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Anthropic just released the first Claude app for Apple Watch",
+      "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+      "pubDate": "2026-12-01T19:22:05.000Z"
     },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
-      "title": "Google Adding AI Training Opt-Out for Search History",
-      "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
-      "pubDate": "2026-12-01T01:48:09.000Z"
+      "title": "YouTube Recap 2026 Now Available: How to See Yours",
+      "url": "https://www.macrumors.com/2026/12/01/youtube-recap-2026/",
+      "pubDate": "2026-12-01T19:00:07.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+      "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+      "pubDate": "2026-12-01T19:00:00.000Z"
     },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "WhatsApp drops support for older iOS and iPadOS versions starting today",
-      "url": "https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today/",
-      "pubDate": "2026-12-01T01:11:41.000Z"
+      "title": "Apple TV just added lots of free classic movies, here’s everything new",
+      "url": "https://9to5mac.com/2026/12/01/apple-tv-just-added-lots-of-free-classic-movies-heres-everything-new/",
+      "pubDate": "2026-12-01T18:55:33.000Z"
     },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
-      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
-      "pubDate": "2026-12-01T01:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
-      "pubDate": "2026-12-01T00:44:30.000Z"
+      "title": "On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads",
+      "url": "https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads",
+      "pubDate": "2026-12-01T18:54:58.000Z"
     },
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
-      "title": "Narwal Flow 2 review: Cleaning your Apple Home with Matter",
-      "url": "https://appleinsider.com/articles/26/12/01/narwal-flow-2-review-cleaning-your-apple-home-with-matter?utm_source=rss",
-      "pubDate": "2026-12-01T00:34:36.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "pubDate": "2026-12-01T00:24:30.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "OpenAI’s dots are everything Siri AI should (and could) be",
-      "url": "https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be/",
-      "pubDate": "2026-12-01T00:18:04.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The best deals and discounts to grab before Cyber Monday ends",
-      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "pubDate": "2026-12-01T00:14:35.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
-      "url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
-      "pubDate": "2026-12-01T00:00:00.000Z"
+      "title": "iOS 27.3 public beta 3 is available",
+      "url": "https://appleinsider.com/articles/26/12/01/ios-273-public-beta-3-is-available?utm_source=rss",
+      "pubDate": "2026-12-01T18:42:43.000Z"
     },
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
-      "title": "Blatant theft of Apple's trade secrets by OpenAI detailed in latest suit filing",
-      "url": "https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing?utm_source=rss",
-      "pubDate": "2026-11-30T23:56:57.000Z"
+      "title": "Apple has been researching an all-glass tactile keyboard for a decade",
+      "url": "https://appleinsider.com/articles/26/12/01/apple-has-been-researching-an-all-glass-tactile-keyboard-for-a-decade?utm_source=rss",
+      "pubDate": "2026-12-01T18:34:54.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Paramount is coming to Movies Anywhere soon",
+      "url": "https://9to5mac.com/2026/12/01/paramount-is-coming-to-movies-anywhere-soon/",
+      "pubDate": "2026-12-01T18:30:16.000Z"
     },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
-      "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
-      "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
-      "pubDate": "2026-11-30T23:53:14.000Z"
+      "title": "Meta Launches $299 Muse Charm",
+      "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
+      "pubDate": "2026-12-01T18:18:02.000Z"
     },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "MacBook Neo vs MacBook Air: Which should you buy right now?",
-      "url": "https://9to5mac.com/2026/11/30/macbook-air-vs-macbook-neo-buying-guide/",
-      "pubDate": "2026-11-30T23:46:31.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Siri AI now in beta on HomePod mini 2, Apple clarifies iPhone Duo face unlocks",
-      "url": "https://appleinsider.com/articles/26/11/30/siri-ai-now-in-beta-on-homepod-mini-2-apple-clarifies-iphone-duo-face-unlocks?utm_source=rss",
-      "pubDate": "2026-11-30T23:44:51.000Z"
+      "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out [U]",
+      "url": "https://9to5mac.com/2026/12/01/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
+      "pubDate": "2026-12-01T18:08:43.000Z"
     },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion",
-      "url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
-      "pubDate": "2026-11-30T23:33:41.000Z"
+      "title": "macOS 27.3 public beta 3 now available, here’s what to expect",
+      "url": "https://9to5mac.com/2026/12/01/macos-27-3-beta-3-public-beta-now-available-heres-what-to-expect/",
+      "pubDate": "2026-12-01T18:07:31.000Z"
     },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
-      "title": "Spyware Disguised as Network Test App Hid in App Store for Months",
-      "url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
-      "pubDate": "2026-11-30T23:24:56.000Z"
+      "title": "Third iOS 27.3 and macOS Golden Gate 27.3 Public Betas Now Available",
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-public-beta-3/",
+      "pubDate": "2026-12-01T18:06:22.000Z"
     },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
-      "url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
-      "pubDate": "2026-11-30T23:20:11.000Z"
+      "title": "iPadOS 27.3, watchOS 27.3, and more available in public beta 3",
+      "url": "https://9to5mac.com/2026/12/01/ipados-27-3-watchos-27-3-and-more-available-in-public-beta-3/",
+      "pubDate": "2026-12-01T18:05:12.000Z"
     },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more",
-      "url": "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more/",
-      "pubDate": "2026-11-30T23:18:00.000Z"
+      "title": "Apple releases iOS 27.3 public beta 3, here’s what’s new",
+      "url": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new/",
+      "pubDate": "2026-12-01T18:05:03.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "ChatGPT’s College Planner completes its rollout to US teens",
+      "url": "https://9to5mac.com/2026/12/01/chatgpts-college-planner-completes-its-rollout-to-us-teens/",
+      "pubDate": "2026-12-01T18:00:00.000Z"
     },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
-      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
-      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
-      "pubDate": "2026-11-30T23:10:39.000Z"
+      "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
+      "url": "https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale",
+      "pubDate": "2026-12-01T17:58:48.000Z"
     },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "pubDate": "2026-11-30T23:06:28.000Z"
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "pubDate": "2026-12-01T17:34:13.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple CarPlay now supports Meta’s Facebook Messenger app",
+      "url": "https://9to5mac.com/2026/12/01/apple-carplay-now-supports-metas-facebook-messenger-app/",
+      "pubDate": "2026-12-01T17:18:49.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Xbox finds a way forward for its Blade game and Arkane",
+      "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+      "pubDate": "2026-12-01T17:00:00.000Z"
     },
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
-      "title": "Cyber Monday Apple deals are selling out fast, save $1,000 before time runs out",
-      "url": "https://appleinsider.com/articles/26/11/30/cyber-monday-apple-deals-are-selling-out-fast-save-1000-before-time-runs-out?utm_source=rss",
-      "pubDate": "2026-11-30T22:56:30.000Z"
+      "title": "How to get your YouTube recap of 2026 and earlier",
+      "url": "https://appleinsider.com/inside/ios/tips/how-to-get-your-youtube-recap-of-2026-and-earlier?utm_source=rss",
+      "pubDate": "2026-12-01T16:55:06.000Z"
     },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3",
-      "url": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/",
-      "pubDate": "2026-11-30T22:39:33.000Z"
+      "title": "Deals: M5 MacBook Air still $400 off, OLED iPad mini $100 off, M5 iPad Pro $350 off, Series 12 $100 off, more",
+      "url": "https://9to5mac.com/2026/12/01/deals-m5-macbook-air-oled-ipad-mini-100-off-series-12/",
+      "pubDate": "2026-12-01T16:29:42.000Z"
     },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
-      "title": "HomePod Mini 2 Supports Siri AI With Latest Betas",
-      "url": "https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/",
-      "pubDate": "2026-11-30T22:24:54.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "macOS Golden Gate 27.3 Beta 3 Now Available for Developers",
-      "url": "https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3/",
-      "pubDate": "2026-11-30T21:51:12.000Z"
+      "title": "Apple Reveals 'The Studio' Season 2 Release Date and First Teaser",
+      "url": "https://www.macrumors.com/2026/12/01/the-studio-season-2-first-teaser/",
+      "pubDate": "2026-12-01T16:25:36.000Z"
     },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "macOS 27.3 beta 3 now available, here’s what’s coming",
-      "url": "https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming/",
-      "pubDate": "2026-11-30T21:51:10.000Z"
+      "title": "Disney+ and Hulu’s app merger starts rolling out today",
+      "url": "https://9to5mac.com/2026/12/01/disney-and-hulus-app-merger-starts-rolling-out-today/",
+      "pubDate": "2026-12-01T16:22:54.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Siri AI limits are getting cut way back, even with an iCloud+ subscription",
+      "url": "https://appleinsider.com/articles/26/12/01/siri-ai-limits-are-severely-cut-for-iphone-users-without-icloud?utm_source=rss",
+      "pubDate": "2026-12-01T16:17:43.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "The HomeView already looks like a huge surprise hit for Apple",
+      "url": "https://9to5mac.com/2026/12/01/the-homeview-already-looks-like-a-huge-surprise-hit-for-apple/",
+      "pubDate": "2026-12-01T16:13:55.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Threads will let you suggest and vote for new communities",
+      "url": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
+      "pubDate": "2026-12-01T16:10:38.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Grab a MacBook Pro for as low as $1,699 with holiday savings",
+      "url": "https://appleinsider.com/articles/26/12/01/grab-a-macbook-pro-for-as-low-as-1699-with-holiday-savings?utm_source=rss",
+      "pubDate": "2026-12-01T16:05:40.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Disney Plus finishes adding Hulu’s biggest features",
+      "url": "https://www.theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+      "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+      "pubDate": "2026-12-01T15:58:17.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "iOS 27.3 Will Let You Buy App Subscriptions for Groups",
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-subscriptions-for-groups/",
+      "pubDate": "2026-12-01T15:22:51.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "pubDate": "2026-12-01T15:21:28.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Nvidia's Jensen Huang will deny everything during Congress testimony",
+      "url": "https://appleinsider.com/articles/26/12/01/nvidias-jensen-huang-will-deny-everything-during-congress-testimony?utm_source=rss",
+      "pubDate": "2026-12-01T15:21:03.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Cyber Monday is over, but some great deals haven’t ended yet",
+      "url": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026",
+      "pubDate": "2026-12-01T15:14:16.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "'The Studio' season two is star-studded, and coming very soon",
+      "url": "https://appleinsider.com/articles/26/12/01/the-studio-season-two-is-star-studded-and-coming-very-soon?utm_source=rss",
+      "pubDate": "2026-12-01T15:05:10.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Google Authenticator is working again on iOS 27 after an App Store update",
+      "url": "https://appleinsider.com/articles/26/12/01/google-authenticator-is-working-again-on-ios-27-after-an-app-store-update?utm_source=rss",
+      "pubDate": "2026-12-01T15:02:57.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Djay Pro 6 Debuts With TrackSense Music Intelligence Features",
+      "url": "https://www.macrumors.com/2026/12/01/djay-pro-6-launch/",
+      "pubDate": "2026-12-01T15:00:11.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Get These Black Friday/Cyber Monday Apple Deals Before They're Gone",
+      "url": "https://www.macrumors.com/2026/12/01/black-friday-cyber-monday-deals-gone/",
+      "pubDate": "2026-12-01T14:42:18.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "With a little ingenuity, you can make your own HomeView accessories",
+      "url": "https://appleinsider.com/articles/26/12/01/with-a-little-ingenuity-you-can-make-your-own-homeview-accessories?utm_source=rss",
+      "pubDate": "2026-12-01T14:18:22.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "North Carolina Delays Mobile ID Rollout Until Spring 2027",
+      "url": "https://www.macrumors.com/2026/12/01/north-carolina-delays-mobile-id-rollout/",
+      "pubDate": "2026-12-01T14:15:05.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "iPhone 18 Downgrades Could Blur the Line With Cheaper iPhone 18e",
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18-downgrades/",
+      "pubDate": "2026-12-01T14:03:24.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple Battersea towers will be lit up again by locals with iPads",
+      "url": "https://appleinsider.com/articles/26/12/01/apple-battersea-towers-will-be-lit-up-again-by-locals-with-ipads?utm_source=rss",
+      "pubDate": "2026-12-01T13:17:38.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Anthropic's hypothetical encryption-breaking quantum algorithm does nothing, yet",
+      "url": "https://appleinsider.com/articles/26/12/01/anthropics-hypothetical-encryption-breaking-quantum-algorithm-does-nothing-yet?utm_source=rss",
+      "pubDate": "2026-12-01T12:59:35.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "iPhone 18 and iPhone 18e again rumored to have 9GB RAM",
+      "url": "https://appleinsider.com/articles/26/12/01/iphone-18-and-iphone-18e-again-rumored-to-have-9gb-ram?utm_source=rss",
+      "pubDate": "2026-12-01T12:50:25.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple's Battersea Christmas Display Project Returns",
+      "url": "https://www.macrumors.com/2026/12/01/apple-battersea-christmas-project-returns/",
+      "pubDate": "2026-12-01T12:20:34.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "iPhone 18 and iPhone 18e Rumored to Share A20 Chip and 9GB RAM",
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18-and-iphone-18e-to-share-9gb-ram/",
+      "pubDate": "2026-12-01T12:09:11.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "iPhone 18e Could Feature Dynamic Island",
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18e-could-feature-dynamic-island/",
+      "pubDate": "2026-12-01T11:47:57.000Z"
     },
     {
       "source": "Six Colors",
@@ -206,104 +353,6 @@
       "pubDate": "2026-11-30T21:51:00.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Third developer betas of iOS 27.3, macOS 27.3 are out now",
-      "url": "https://appleinsider.com/articles/26/11/30/third-developer-betas-of-ios-273-macos-273-are-out-now?utm_source=rss",
-      "pubDate": "2026-11-30T21:43:51.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
-      "url": "https://9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
-      "pubDate": "2026-11-30T21:41:38.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3",
-      "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
-      "pubDate": "2026-11-30T21:36:48.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas",
-      "url": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/",
-      "pubDate": "2026-11-30T21:35:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple releases iOS 27.3 beta 3 for iPhone",
-      "url": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
-      "pubDate": "2026-11-30T21:33:48.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more",
-      "url": "https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more/",
-      "pubDate": "2026-11-30T21:33:47.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
-      "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
-      "pubDate": "2026-11-30T21:30:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Our 10+ favorite Cyber Monday deals that might not be this low again",
-      "url": "https://9to5mac.com/2026/11/30/our-10-favorite-cyber-monday-deals-that-might-not-be-this-low-again/",
-      "pubDate": "2026-11-30T21:17:05.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "pubDate": "2026-11-30T20:38:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "pubDate": "2026-11-30T20:32:52.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
-      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
-      "pubDate": "2026-11-30T20:31:46.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Government malware app was on App Store for six months",
-      "url": "https://appleinsider.com/articles/26/11/30/government-malware-app-was-on-app-store-for-six-months?utm_source=rss",
-      "pubDate": "2026-11-30T19:47:07.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Anthropic pauses advanced AI model release to enhance safety & security",
-      "url": "https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security?utm_source=rss",
-      "pubDate": "2026-11-30T18:41:36.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities",
-      "url": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/",
-      "pubDate": "2026-11-30T18:31:33.000Z"
-    },
-    {
       "source": "Six Colors",
       "sourceHomepage": "https://sixcolors.com",
       "title": "The unbearable heaviness of Messages in iCloud",
@@ -311,60 +360,11 @@
       "pubDate": "2026-11-30T18:00:00.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "At just $249, Beats 360 are a great Cyber Monday alternative to AirPods Max 2",
-      "url": "https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2?utm_source=rss",
-      "pubDate": "2026-11-30T17:48:19.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Put an iPad mini 7 in your bag while it's $120 off and just $479 for Cyber Monday",
-      "url": "https://appleinsider.com/articles/26/11/30/put-an-ipad-mini-7-in-your-bag-while-its-120-off-and-just-479-for-cyber-monday?utm_source=rss",
-      "pubDate": "2026-11-30T17:05:02.000Z"
-    },
-    {
       "source": "Six Colors",
       "sourceHomepage": "https://sixcolors.com",
       "title": "(Sponsor) Rogue Amoeba’s SoundSource: Superior Sound Control for Your Mac",
       "url": "https://sixcolors.com/feed-only/2026/11/rogue-amoebas-soundsource-superior-sound-control-for-your-mac/",
       "pubDate": "2026-11-30T17:00:10.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "How to get Apple's revamped 2026 Apple Music Replay",
-      "url": "https://appleinsider.com/inside/apple-music/tips/how-to-get-apples-revamped-2026-apple-music-replay?utm_source=rss",
-      "pubDate": "2026-11-30T16:58:43.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Smarter holiday decor & our 2026 smart home gift guide on Smart Home Insider",
-      "url": "https://appleinsider.com/articles/26/11/30/smarter-holiday-decor-our-2026-smart-home-gift-guide-on-smart-home-insider?utm_source=rss",
-      "pubDate": "2026-11-30T16:57:03.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple Podcasts Replay shows which podcasts you played most in 2026",
-      "url": "https://appleinsider.com/articles/26/11/30/apple-podcasts-replay-shows-which-podcasts-you-played-most-in-2026?utm_source=rss",
-      "pubDate": "2026-11-30T16:55:52.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Best Cyber Monday Accessory Discounts From Amazon, Anker, Sonos, and More",
-      "url": "https://www.macrumors.com/2026/11/30/best-cyber-monday-accessory-deals/",
-      "pubDate": "2026-11-30T16:52:16.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Podcasts Now Has Its Own Year-End Replay",
-      "url": "https://www.macrumors.com/2026/11/30/apple-podcasts-replay/",
-      "pubDate": "2026-11-30T16:32:23.000Z"
     },
     {
       "source": "Six Colors",
