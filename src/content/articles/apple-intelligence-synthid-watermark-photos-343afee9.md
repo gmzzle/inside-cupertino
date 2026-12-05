@@ -1,7 +1,7 @@
 ---
 title: "Your iPhone Quietly Watermarks AI Edits Now. Even Your Real Photos Can Get Tagged."
 description: "Since iOS 27.2, Clean Up, Extend, Spatial Reframing and Image Playground add an invisible Google SynthID watermark. What gets tagged, what doesn't, and how to check."
-pubDate: 2026-12-05T15:15:00.000Z
+pubDate: 2026-12-05T15:10:00.000Z
 draft: false
 author: "Inside Cupertino"
 tags:
