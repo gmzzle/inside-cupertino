@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:25:56.026Z",
+  "generatedAt": "2026-12-06T19:17:16.491Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -24,9 +24,100 @@
   ],
   "items": [
     {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "pubDate": "2026-12-06T19:11:59.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "pubDate": "2026-12-06T18:25:27.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "AirPods Pro 3 Back in Stock at $149 All-Time Low Price, Plus AirPods 5 Hit $89",
+      "url": "https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/",
+      "pubDate": "2026-12-06T17:52:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
+      "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
+      "pubDate": "2026-12-06T17:49:42.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "pubDate": "2026-12-06T16:21:15.000Z"
+    },
+    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
-      "title": "Amazon slashes AirPods 5 to $89, revives $149 AirPods Pro 3 deal",
+      "title": "Apple tried mushroom fibers to make a leather-substitute TechWoven replacement",
+      "url": "https://appleinsider.com/articles/26/12/06/apple-tried-mushroom-fibers-to-make-a-leather-substitute-techwoven-replacement?utm_source=rss",
+      "pubDate": "2026-12-06T15:51:55.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Budget product line launches will be early 2027 priorities for Apple",
+      "url": "https://appleinsider.com/articles/26/12/06/budget-product-line-launches-will-be-early-2027-priorities-for-apple?utm_source=rss",
+      "pubDate": "2026-12-06T15:28:54.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple developing new fake leather material to replace TechWoven: report",
+      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+      "pubDate": "2026-12-06T15:21:36.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Watch Series 12 Returns to Black Friday Lows at $100 Off",
+      "url": "https://www.macrumors.com/2026/12/06/apple-watch-12-black-friday/",
+      "pubDate": "2026-12-06T15:01:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
+      "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+      "pubDate": "2026-12-06T14:17:15.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "pubDate": "2026-12-06T14:00:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+      "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
+      "pubDate": "2026-12-06T13:47:06.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "pubDate": "2026-12-06T13:00:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Amazon's best $149 AirPods Pro 3 deal is back",
       "url": "https://appleinsider.com/articles/26/12/06/amazon-slashes-airpods-5-to-89-revives-149-airpods-pro-3-deal?utm_source=rss",
       "pubDate": "2026-12-06T10:24:34.000Z"
     },
@@ -126,7 +217,7 @@
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low",
       "url": "https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/",
-      "pubDate": "2026-12-05T16:23:23.000Z"
+      "pubDate": "2026-12-05T16:23:12.000Z"
     },
     {
       "source": "MacRumors",
@@ -141,20 +232,6 @@
       "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
       "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
       "pubDate": "2026-12-05T16:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "pubDate": "2026-12-05T15:58:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "pubDate": "2026-12-05T15:00:00.000Z"
     },
     {
       "source": "AppleInsider",
@@ -176,20 +253,6 @@
       "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
       "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
       "pubDate": "2026-12-05T14:00:12.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Solitaire is having a moment",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "pubDate": "2026-12-05T13:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "A great new app for saving almost anything",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "pubDate": "2026-12-05T13:00:00.000Z"
     },
     {
       "source": "AppleInsider",
@@ -220,13 +283,6 @@
       "pubDate": "2026-12-05T01:26:27.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "pubDate": "2026-12-04T23:32:35.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "15 More iPhone Duo Apps Worth Trying",
@@ -234,32 +290,11 @@
       "pubDate": "2026-12-04T23:20:06.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
-      "url": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
-      "pubDate": "2026-12-04T22:58:39.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
-      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
-      "pubDate": "2026-12-04T22:54:59.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "TSMC Arizona fab is supplying 100 million chips in a year for Apple",
       "url": "https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple?utm_source=rss",
       "pubDate": "2026-12-04T22:35:37.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
-      "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
-      "pubDate": "2026-12-04T21:50:32.000Z"
     },
     {
       "source": "MacRumors",
@@ -311,46 +346,11 @@
       "pubDate": "2026-12-04T17:03:35.000Z"
     },
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Disney+ App Now Optimized for iPhone Duo",
-      "url": "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/",
-      "pubDate": "2026-12-04T16:59:37.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "B&H slashes LG UltraFine 6K monitor to $1,299.99 with coupon",
       "url": "https://appleinsider.com/articles/26/12/04/bh-slashes-lg-ultrafine-6k-monitor-to-129999-with-coupon?utm_source=rss",
       "pubDate": "2026-12-04T16:50:45.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "AirPods 5 Drop to $99 for the First Time Ever on Amazon",
-      "url": "https://www.macrumors.com/2026/12/04/airpods-5-drop-to-99/",
-      "pubDate": "2026-12-04T15:26:24.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "'Widow's Bay' and 'Margo's Got Money Troubles' make AFI's top 10 shows of 2026",
-      "url": "https://appleinsider.com/articles/26/12/04/widows-bay-and-margos-got-money-troubles-make-afis-top-10-shows-of-2026?utm_source=rss",
-      "pubDate": "2026-12-04T15:21:50.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "iPhone Neo video speculation is fun, but incredibly unlikely as envisioned",
-      "url": "https://appleinsider.com/articles/26/12/04/iphone-neo-video-speculation-is-fun-but-incredibly-unlikely-as-envisioned?utm_source=rss",
-      "pubDate": "2026-12-04T15:14:59.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit",
-      "url": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
-      "pubDate": "2026-12-04T15:09:24.000Z"
     },
     {
       "source": "Six Colors",
