@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:42:12.206Z",
+  "generatedAt": "2026-12-06T10:25:56.026Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Amazon slashes AirPods 5 to $89, revives $149 AirPods Pro 3 deal",
+      "url": "https://appleinsider.com/articles/26/12/06/amazon-slashes-airpods-5-to-89-revives-149-airpods-pro-3-deal?utm_source=rss",
+      "pubDate": "2026-12-06T10:24:34.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
+      "url": "https://appleinsider.com/articles/26/12/06/apple-watch-series-12-hits-299-save-100-on-gps-cellular-styles?utm_source=rss",
+      "pubDate": "2026-12-06T08:59:24.000Z"
+    },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
@@ -50,6 +64,13 @@
       "title": "Fortnite launches its ‘next era’ with a new way to play",
       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "pubDate": "2026-12-05T20:33:04.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
+      "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+      "pubDate": "2026-12-05T20:30:00.000Z"
     },
     {
       "source": "9to5Mac",
@@ -180,7 +201,7 @@
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
-      "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
+      "title": "Weekend Apple deals: AirPods 5 $89 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
       "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
       "pubDate": "2026-12-05T12:47:10.000Z"
     },
@@ -246,13 +267,6 @@
       "title": "Apple Raises AppleCare+ Prices for Several Macs",
       "url": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
       "pubDate": "2026-12-04T21:48:28.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Three new Apple Home Collection accessories now available to order",
-      "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/",
-      "pubDate": "2026-12-04T21:37:31.000Z"
     },
     {
       "source": "MacRumors",
@@ -337,20 +351,6 @@
       "title": "Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit",
       "url": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
       "pubDate": "2026-12-04T15:09:24.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "AirPods 5 plunge to record-low $99 for the weekend",
-      "url": "https://appleinsider.com/articles/26/12/04/airpods-5-plunge-to-record-low-99-for-the-weekend?utm_source=rss",
-      "pubDate": "2026-12-04T14:39:33.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Leaker places iPhone 18 delay at CEO Ternus' door",
-      "url": "https://appleinsider.com/articles/26/12/04/leaker-places-iphone-18-delay-at-ceo-ternus-door?utm_source=rss",
-      "pubDate": "2026-12-04T13:13:22.000Z"
     },
     {
       "source": "Six Colors",
