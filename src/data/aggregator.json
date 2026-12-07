@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:52:54.206Z",
+  "generatedAt": "2026-12-07T11:36:38.257Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Meta's Muse AI Agent App Now Available in the EU",
+      "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+      "pubDate": "2026-12-07T11:31:22.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+      "pubDate": "2026-12-07T09:00:02.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "AirPods Pro 3 Back in Stock at $149 All-Time Low Price, Plus AirPods 5 Hit $89",
+      "url": "https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/",
+      "pubDate": "2026-12-07T01:25:00.000Z"
+    },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
@@ -57,13 +78,6 @@
       "title": "The uncredited father of the CD has died",
       "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
       "pubDate": "2026-12-06T18:25:27.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "AirPods Pro 3 Back in Stock at $149 All-Time Low Price, Plus AirPods 5 Hit $89",
-      "url": "https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/",
-      "pubDate": "2026-12-06T17:52:00.000Z"
     },
     {
       "source": "MacRumors",
@@ -190,13 +204,6 @@
       "title": "HomeView is great, but its widgets have room for improvement",
       "url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
       "pubDate": "2026-12-05T20:06:09.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "pubDate": "2026-12-05T19:49:32.000Z"
     },
     {
       "source": "9to5Mac",
@@ -330,13 +337,6 @@
       "title": "(Sponsor) SoundSource by Rogue Amoeba",
       "url": "https://sixcolors.com/sponsor/2026/12/soundsource-by-rogue-amoeba-2/",
       "pubDate": "2026-12-04T18:00:00.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple's New (RED) AirPods Max 2 Now Available for $100 Off",
-      "url": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off/",
-      "pubDate": "2026-12-04T17:36:00.000Z"
     },
     {
       "source": "AppleInsider",
