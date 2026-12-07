@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:17:16.491Z",
+  "generatedAt": "2026-12-07T01:52:54.206Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+      "pubDate": "2026-12-07T01:20:18.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "pubDate": "2026-12-07T01:05:21.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Sunday Reboot: Encryption, AI, and the heat death of the universe",
+      "url": "https://appleinsider.com/articles/26/12/06/sunday-reboot-encryption-ai-and-the-heat-death-of-the-universe?utm_source=rss",
+      "pubDate": "2026-12-06T20:36:12.000Z"
+    },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
@@ -227,13 +248,6 @@
       "pubDate": "2026-12-05T16:20:00.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "pubDate": "2026-12-05T16:00:00.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "macOS Private Folders tells you how much you risk if you grant access to AI apps",
@@ -332,25 +346,11 @@
       "pubDate": "2026-12-04T17:20:25.000Z"
     },
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "The MacRumors Show: Apple's New (RED) Products and Siri AI Problems",
-      "url": "https://www.macrumors.com/2026/12/04/the-macrumors-show-new-red-products/",
-      "pubDate": "2026-12-04T17:17:41.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "AI & 20-inch iPads with Stephen Robles, on the AppleInsider Podcast",
       "url": "https://appleinsider.com/articles/26/12/04/ai-20-inch-ipads-with-stephen-robles-on-the-appleinsider-podcast?utm_source=rss",
       "pubDate": "2026-12-04T17:03:35.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "B&H slashes LG UltraFine 6K monitor to $1,299.99 with coupon",
-      "url": "https://appleinsider.com/articles/26/12/04/bh-slashes-lg-ultrafine-6k-monitor-to-129999-with-coupon?utm_source=rss",
-      "pubDate": "2026-12-04T16:50:45.000Z"
     },
     {
       "source": "Six Colors",
