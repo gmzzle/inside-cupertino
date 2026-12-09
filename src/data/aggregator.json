@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:43:25.398Z",
+  "generatedAt": "2026-12-09T12:48:33.687Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,118 @@
     }
   ],
   "items": [
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple finally gets its day in EU court to appeal $2 billion Apple Music fine",
+      "url": "https://appleinsider.com/articles/26/12/09/apple-finally-gets-its-day-in-eu-court-to-appeal-2-billion-apple-music-fine?utm_source=rss",
+      "pubDate": "2026-12-09T12:39:16.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Instagram App for Apple TV Expands to Seven More Countries",
+      "url": "https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/",
+      "pubDate": "2026-12-09T12:29:26.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Memory pricing may be peaking, but will Apple product prices fall?",
+      "url": "https://9to5mac.com/2026/12/09/memory-pricing-may-be-peaking-but-will-apple-product-prices-fall/",
+      "pubDate": "2026-12-09T12:16:29.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Fights $2 Billion EU Antitrust Fine Over Spotify Complaint",
+      "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/",
+      "pubDate": "2026-12-09T12:01:35.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Turn NASA’s stunning Roman images into your own Vision Pro Environments",
+      "url": "https://9to5mac.com/2026/12/09/nasa-roman-vision-pro-environments-visionos-27/",
+      "pubDate": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Oof, tech really got expensive this year",
+      "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+      "pubDate": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "pubDate": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Podcast) Designed in California 21: Dead Zone (Part 4, The Exit of Steve Jobs)",
+      "url": "https://sixcolors.com/podcast/2026/12/designed-in-california-21-dead-zone-part-4-the-exit-of-steve-jobs/",
+      "pubDate": "2026-12-09T10:00:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Is Still Protecting Jony Ive's All-Glass iPhone Vision",
+      "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/",
+      "pubDate": "2026-12-09T09:48:09.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Spotify is cutting 5 percent of its global workforce",
+      "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+      "pubDate": "2026-12-09T09:03:19.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Children's & Family Emmy Awards give Apple TV a record 32 nominations",
+      "url": "https://appleinsider.com/articles/26/12/09/childrens-family-emmy-awards-give-apple-tv-a-record-32-nominations?utm_source=rss",
+      "pubDate": "2026-12-09T02:03:54.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Firefox's Free Built-In VPN Comes to iPhone",
+      "url": "https://www.macrumors.com/2026/12/08/firefox-iphone-vpn/",
+      "pubDate": "2026-12-09T01:26:48.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iOS 27 makes a great change to Apple Pay on iPhone",
+      "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
+      "pubDate": "2026-12-09T01:21:21.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple services outage impacted Apple Music, Apple TV & App Store",
+      "url": "https://appleinsider.com/articles/26/12/09/apple-services-outage-impacts-apple-music-apple-tv-app-store?utm_source=rss",
+      "pubDate": "2026-12-09T01:20:56.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U]",
+      "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
+      "pubDate": "2026-12-09T01:11:52.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "9to5Mac Daily: December 8, 2026 – iOS 27.3 RC, HomeView update",
+      "url": "https://9to5mac.com/2026/12/08/daily-december-8-2026/",
+      "pubDate": "2026-12-09T01:06:39.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -115,13 +227,6 @@
       "pubDate": "2026-12-08T21:09:24.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
-      "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
-      "pubDate": "2026-12-08T21:01:48.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Robotic HomeView With Movable Arm Could Launch in 2027",
@@ -150,27 +255,6 @@
       "pubDate": "2026-12-08T20:28:02.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "LG’s new Apple Home indoor camera does something clever to protect your privacy",
-      "url": "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/",
-      "pubDate": "2026-12-08T20:26:07.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Samsung’s Dynamic Island clone gets a hands-on leak [Video]",
-      "url": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
-      "pubDate": "2026-12-08T20:24:42.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "iPadOS 27.3 adds powerful new reason to use an Apple Pencil",
-      "url": "https://9to5mac.com/2026/12/08/ipados-27-3-adds-powerful-new-reason-to-use-an-apple-pencil/",
-      "pubDate": "2026-12-08T19:58:54.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
@@ -185,39 +269,11 @@
       "pubDate": "2026-12-08T19:23:46.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple 2026 holiday deals: The best prices still live on AirPods, MacBook Air, Apple Watch, much more",
-      "url": "https://9to5mac.com/2026/12/08/apple-2026-holiday-deals-now-live/",
-      "pubDate": "2026-12-08T19:11:58.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "A data center trade group set new standards for companies",
-      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-      "pubDate": "2026-12-08T18:46:52.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "iPhone Duo hinge stress test approaches million-fold milestone",
       "url": "https://appleinsider.com/articles/26/12/08/iphone-duo-hinge-stress-test-approaches-million-fold-milestone?utm_source=rss",
       "pubDate": "2026-12-08T18:37:22.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "pubDate": "2026-12-08T18:21:20.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-      "pubDate": "2026-12-08T18:14:38.000Z"
     },
     {
       "source": "Six Colors",
@@ -253,13 +309,6 @@
       "title": "Apple's market domination over rivals is getting stronger",
       "url": "https://appleinsider.com/articles/26/12/08/apples-market-domination-over-rivals-is-getting-stronger?utm_source=rss",
       "pubDate": "2026-12-08T16:40:31.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Amazon launches first price drop on AirPods 5 with Wireless Charging Case",
-      "url": "https://appleinsider.com/articles/26/12/08/amazon-launches-first-price-drop-on-airpods-5-with-wireless-charging-case?utm_source=rss",
-      "pubDate": "2026-12-08T16:32:23.000Z"
     },
     {
       "source": "MacRumors",
@@ -304,62 +353,6 @@
       "pubDate": "2026-12-08T14:57:57.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Get nine ports for $110 with OWC's new USB4 Portable Dock for Mac & iPad",
-      "url": "https://appleinsider.com/articles/26/12/08/get-nine-ports-for-110-with-owcs-new-usb4-portable-dock-for-mac-ipad?utm_source=rss",
-      "pubDate": "2026-12-08T14:36:48.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple Pay now available in Pakistan",
-      "url": "https://appleinsider.com/articles/26/12/08/apple-pay-now-available-in-pakistan?utm_source=rss",
-      "pubDate": "2026-12-08T14:35:38.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "AirPods 5 With Wireless Charging Case Sees First Price Drop on Amazon",
-      "url": "https://www.macrumors.com/2026/12/08/airpods-5-wireless-price-drop/",
-      "pubDate": "2026-12-08T14:20:43.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "WhatsApp Rolls Out Scam Alert That Runs Entirely On-Device",
-      "url": "https://www.macrumors.com/2026/12/08/whatsapp-rolls-out-scam-alert-on-device/",
-      "pubDate": "2026-12-08T14:09:15.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Pay Now Available in Pakistan",
-      "url": "https://www.macrumors.com/2026/12/08/apple-pay-in-pakistan/",
-      "pubDate": "2026-12-08T14:00:21.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Laurene Powell Jobs taps former Apple executive to oversee billions in climate funding",
-      "url": "https://appleinsider.com/articles/26/12/08/laurene-powell-jobs-taps-former-apple-executive-to-oversee-billions-in-climate-funding?utm_source=rss",
-      "pubDate": "2026-12-08T13:13:33.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Final Fantasy XIV Online going Apple Silicon native soon",
-      "url": "https://appleinsider.com/articles/26/12/08/final-fantasy-xiv-online-going-apple-silicon-native-soon?utm_source=rss",
-      "pubDate": "2026-12-08T13:07:02.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Watch Siri Recap and Live Rewind Face State Privacy Review",
-      "url": "https://www.macrumors.com/2026/12/08/apple-watch-siri-recap-live-rewind-privacy-review/",
-      "pubDate": "2026-12-08T12:06:20.000Z"
-    },
-    {
       "source": "Six Colors",
       "sourceHomepage": "https://sixcolors.com",
       "title": "The man who found ‘Bliss’ has died ↦",
@@ -372,6 +365,13 @@
       "title": "Mooseface: Apple Watch face generator ↦",
       "url": "https://sixcolors.com/link/2026/12/mooseface-apple-watch-face-generator/",
       "pubDate": "2026-12-08T04:21:31.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Podcast) Upgrade 649: Calling Mum",
+      "url": "https://sixcolors.com/podcast/2026/12/upgrade-649-calling-mum/",
+      "pubDate": "2026-12-07T22:09:00.000Z"
     }
   ]
 }
