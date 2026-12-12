@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:13:05.263Z",
+  "generatedAt": "2026-12-12T19:46:25.232Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,153 @@
     }
   ],
   "items": [
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "pubDate": "2026-12-12T19:13:02.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
+      "url": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
+      "pubDate": "2026-12-12T18:50:24.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "PayPal Pay Later rolling out to Apple Pay as extra checkout options",
+      "url": "https://appleinsider.com/articles/26/12/12/paypal-pay-later-rolling-out-to-apple-pay-as-extra-checkout-options?utm_source=rss",
+      "pubDate": "2026-12-12T18:35:55.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "pubDate": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "pubDate": "2026-12-12T17:24:57.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "pubDate": "2026-12-12T17:20:14.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple Pay gets another way to buy now and pay later",
+      "url": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/",
+      "pubDate": "2026-12-12T17:03:02.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon",
+      "url": "https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price/",
+      "pubDate": "2026-12-12T16:58:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Pay Now Lets You 'Pay Later' With PayPal",
+      "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
+      "pubDate": "2026-12-12T16:55:53.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Matic made the iPhone of robot vacuums, and now it’s giving us a look at what’s next",
+      "url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
+      "pubDate": "2026-12-12T16:33:49.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple Watch keeps getting smarter with three December app launches",
+      "url": "https://9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026/",
+      "pubDate": "2026-12-12T16:02:49.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "pubDate": "2026-12-12T16:00:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "CarPlay now has two different Claude apps",
+      "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
+      "pubDate": "2026-12-12T15:27:06.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "pubDate": "2026-12-12T15:00:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else",
+      "url": "https://9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else/",
+      "pubDate": "2026-12-12T14:19:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More",
+      "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+      "pubDate": "2026-12-12T14:00:13.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "pubDate": "2026-12-12T14:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "pubDate": "2026-12-12T13:00:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
+      "url": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
+      "pubDate": "2026-12-12T12:56:14.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "pubDate": "2026-12-12T12:00:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Save up to $120 on AirPods 5, AirPods Pro 3 & AirPods Max 2",
+      "url": "https://appleinsider.com/articles/26/12/12/save-up-to-120-on-airpods-5-airpods-pro-3-airpods-max-2?utm_source=rss",
+      "pubDate": "2026-12-12T06:11:07.000Z"
+    },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
@@ -73,13 +220,6 @@
       "pubDate": "2026-12-11T21:41:50.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "pubDate": "2026-12-11T21:30:00.000Z"
-    },
-    {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
       "title": "WhatsApp is working on a long-requested media sharing feature",
@@ -99,111 +239,6 @@
       "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
       "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
       "pubDate": "2026-12-11T20:57:16.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Matic is making a robot with arms",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "pubDate": "2026-12-11T20:46:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "This one macOS setting has made my Downloads folder much less cluttered",
-      "url": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
-      "pubDate": "2026-12-11T20:36:55.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "iOS 27.3 launches next week: Here are my three favorite new features",
-      "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
-      "pubDate": "2026-12-11T20:23:05.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Strava revamps its annual fitness recap with new insights, collectible cards, more",
-      "url": "https://9to5mac.com/2026/12/11/strava-revamps-its-annual-fitness-recap-with-new-insights-collectible-cards-more/",
-      "pubDate": "2026-12-11T20:01:07.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "pubDate": "2026-12-11T20:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "pubDate": "2026-12-11T20:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "pubDate": "2026-12-11T19:55:45.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-      "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-      "pubDate": "2026-12-11T19:13:14.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
-      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-      "pubDate": "2026-12-11T19:07:39.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Amazon’s newest Kindles just received their first big discount",
-      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-      "pubDate": "2026-12-11T19:05:53.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "pubDate": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple TV has two of its biggest hit shows returning early next year",
-      "url": "https://9to5mac.com/2026/12/11/apple-tv-has-two-of-its-biggest-hit-shows-returning-early-next-year/",
-      "pubDate": "2026-12-11T18:40:04.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "This is Microsoft’s new Windows 11 wallpaper",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "pubDate": "2026-12-11T18:10:38.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-      "pubDate": "2026-12-11T18:09:24.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Editing WordPress in Safari? This small fix solves an major bug",
-      "url": "https://9to5mac.com/2026/12/11/fix-wordpress-text-highlighting-safari/",
-      "pubDate": "2026-12-11T17:36:06.000Z"
     },
     {
       "source": "Six Colors",
@@ -252,7 +287,7 @@
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Watch Series 12 All-Time Low Prices Beginning to Slip, Get One at $99 Off for Christmas",
       "url": "https://www.macrumors.com/2026/12/11/apple-watch-series-12-99-off/",
-      "pubDate": "2026-12-11T14:57:22.000Z"
+      "pubDate": "2026-12-11T14:57:15.000Z"
     },
     {
       "source": "AppleInsider",
@@ -287,7 +322,7 @@
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple's (RED) AirPods Max 2 Hits New Low Price of $429",
       "url": "https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price/",
-      "pubDate": "2026-12-11T13:49:14.000Z"
+      "pubDate": "2026-12-11T13:49:04.000Z"
     },
     {
       "source": "AppleInsider",
@@ -311,39 +346,11 @@
       "pubDate": "2026-12-11T12:56:53.000Z"
     },
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "'TIMBERLAKE' Four-Part Documentary Now Streaming on Apple TV",
-      "url": "https://www.macrumors.com/2026/12/11/timberlake-documentary-streaming-apple-tv/",
-      "pubDate": "2026-12-11T12:38:23.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "Apple HomeView review one month later: A winning passive computing play",
       "url": "https://appleinsider.com/articles/26/12/11/apple-homeview-review-one-month-later-a-winning-passive-computing-play?utm_source=rss",
       "pubDate": "2026-12-11T12:30:49.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Joining the App Economy: How to get an app on the App Store",
-      "url": "https://appleinsider.com/articles/26/12/11/joining-the-app-economy-how-to-get-an-app-on-the-app-store?utm_source=rss",
-      "pubDate": "2026-12-11T12:24:10.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "20th Anniversary iPhone Among Four 2027 Pro Models, Says Leaker",
-      "url": "https://www.macrumors.com/2026/12/11/four-iphones-20th-anniversary-pro-models/",
-      "pubDate": "2026-12-11T10:45:29.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "AI Assistant Instinct to Expand Beyond iMessage With Own App",
-      "url": "https://www.macrumors.com/2026/12/11/ai-assistant-instinct-expand-imessage-own-app/",
-      "pubDate": "2026-12-11T10:18:05.000Z"
     },
     {
       "source": "Six Colors",
@@ -365,13 +372,6 @@
       "title": "(Podcast) The Rebound 628: That Baby Is Shredded",
       "url": "https://sixcolors.com/podcast/2026/12/the-rebound-628-that-baby-is-shredded/",
       "pubDate": "2026-12-09T19:00:00.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "(Podcast) Designed in California 21: Dead Zone (Part 4, The Exit of Steve Jobs)",
-      "url": "https://sixcolors.com/podcast/2026/12/designed-in-california-21-dead-zone-part-4-the-exit-of-steve-jobs/",
-      "pubDate": "2026-12-09T10:00:00.000Z"
     }
   ]
 }
