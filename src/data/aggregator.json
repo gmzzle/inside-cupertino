@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:46:25.232Z",
+  "generatedAt": "2026-12-13T08:36:01.809Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
+      "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/",
+      "pubDate": "2026-12-12T21:33:21.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
+      "url": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
+      "pubDate": "2026-12-12T20:30:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware",
+      "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
+      "pubDate": "2026-12-12T20:01:40.000Z"
+    },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
@@ -211,27 +232,6 @@
       "title": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend",
       "url": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
       "pubDate": "2026-12-11T21:46:03.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
-      "url": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
-      "pubDate": "2026-12-11T21:41:50.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "WhatsApp is working on a long-requested media sharing feature",
-      "url": "https://9to5mac.com/2026/12/11/whatsapp-is-working-on-a-long-requested-media-sharing-feature/",
-      "pubDate": "2026-12-11T21:19:57.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
-      "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
-      "pubDate": "2026-12-11T21:01:33.000Z"
     },
     {
       "source": "MacRumors",
