@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:36:01.809Z",
+  "generatedAt": "2026-12-14T00:57:10.474Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,209 @@
     }
   ],
   "items": [
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Sunday Reboot: Don't be the parent battered by in-app purchases",
+      "url": "https://appleinsider.com/articles/26/12/13/sunday-reboot-dont-be-the-parent-battered-by-in-app-purchases?utm_source=rss",
+      "pubDate": "2026-12-13T23:35:55.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "It’s an Apple TV screen saver that makes noise, Charlie Brown",
+      "url": "https://sixcolors.com/post/2026/12/its-an-apple-tv-screen-saver-that-makes-noise-charlie-brown/",
+      "pubDate": "2026-12-13T21:46:02.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "9to5Mac Overtime 094: A proof of concept",
+      "url": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
+      "pubDate": "2026-12-13T21:41:36.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "pubDate": "2026-12-13T19:43:13.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple's M4 iPad Air dips to $599, save $150 with delivery by Christmas",
+      "url": "https://appleinsider.com/articles/26/12/13/apples-m4-ipad-air-dips-to-599-save-150-with-delivery-by-christmas?utm_source=rss",
+      "pubDate": "2026-12-13T18:44:20.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple's early 2027 launches will include iPhones, MacBook Neo",
+      "url": "https://appleinsider.com/articles/26/12/13/apples-early-2027-launches-will-include-iphones-macbook-neo?utm_source=rss",
+      "pubDate": "2026-12-13T18:09:58.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Missed Beats 360 on Black Friday? The $100 Discount Is Back",
+      "url": "https://www.macrumors.com/2026/12/13/beats-360-black-friday-back/",
+      "pubDate": "2026-12-13T17:01:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179",
+      "url": "https://www.macrumors.com/2026/12/13/apple-watch-se-3-starting-at-179/",
+      "pubDate": "2026-12-13T16:55:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Aims to Release These New Macs Next Year",
+      "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
+      "pubDate": "2026-12-13T16:50:07.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Entire Apple Watch range expected to have a major 2027 overhaul",
+      "url": "https://appleinsider.com/articles/26/12/13/entire-apple-watch-range-expected-to-have-a-major-2027-overhaul?utm_source=rss",
+      "pubDate": "2026-12-13T16:34:08.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Reportedly Plans to Release These New Products by March",
+      "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/",
+      "pubDate": "2026-12-13T16:24:49.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year",
+      "url": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/",
+      "pubDate": "2026-12-13T16:20:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple's move to more powerful Private Cloud Compute infrastructure continues in 2027",
+      "url": "https://appleinsider.com/articles/26/12/13/apples-move-to-more-powerful-private-cloud-compute-infrastructure-continues-in-2027?utm_source=rss",
+      "pubDate": "2026-12-13T16:16:19.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Two New Apple Pencils Expected Alongside Three New iPads Next Year",
+      "url": "https://www.macrumors.com/2026/12/13/two-new-apple-pencils-in-2027-rumor/",
+      "pubDate": "2026-12-13T16:11:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year",
+      "url": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/",
+      "pubDate": "2026-12-13T15:54:14.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "More multitasking changes expected for iOS 28, macOS 28",
+      "url": "https://appleinsider.com/articles/26/12/13/more-multitasking-changes-expected-for-ios-28-macos-28?utm_source=rss",
+      "pubDate": "2026-12-13T15:37:46.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "pubDate": "2026-12-13T15:34:23.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "My favorite albums of 2026",
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "pubDate": "2026-12-13T15:30:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "pubDate": "2026-12-13T15:28:44.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
+      "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
+      "pubDate": "2026-12-13T15:26:17.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iOS 28 could revamp iPhone multitasking, per report",
+      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+      "pubDate": "2026-12-13T15:25:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+      "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+      "pubDate": "2026-12-13T15:24:39.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "pubDate": "2026-12-13T15:00:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple Watch SE 3 drops to $179, marking return of Black Friday price",
+      "url": "https://appleinsider.com/articles/26/12/13/apple-watch-se-3-drops-to-179-marking-return-of-black-friday-price?utm_source=rss",
+      "pubDate": "2026-12-13T14:41:48.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Why I’m returning the hottest cameras of the year",
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "pubDate": "2026-12-13T14:00:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Ex-Apple Towson employees prepare to open their own repair store",
+      "url": "https://appleinsider.com/articles/26/12/13/ex-apple-towson-employees-prepare-to-open-their-own-repair-store?utm_source=rss",
+      "pubDate": "2026-12-13T13:45:03.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "pubDate": "2026-12-13T13:00:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Twelve South 2026 holiday deals up to 60% off: Airfly Drive CarPlay adapter, MagSafe chargers, more",
+      "url": "https://9to5mac.com/2026/12/13/twelve-south-holiday-deals-carplay-adapter-magsafe-chargers/",
+      "pubDate": "2026-12-13T12:58:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Crime blotter: 125 iPhones stolen in India and viral video",
+      "url": "https://appleinsider.com/articles/26/12/13/crime-blotter-125-iphones-stolen-in-india-and-viral-video?utm_source=rss",
+      "pubDate": "2026-12-13T12:24:13.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -80,13 +283,6 @@
       "pubDate": "2026-12-12T17:24:57.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Ledger tells Taproot users to move funds",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "pubDate": "2026-12-12T17:20:14.000Z"
-    },
-    {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
       "title": "Apple Pay gets another way to buy now and pay later",
@@ -96,7 +292,7 @@
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
-      "title": "AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon",
+      "title": "AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon [Update: Gone]",
       "url": "https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price/",
       "pubDate": "2026-12-12T16:58:00.000Z"
     },
@@ -122,13 +318,6 @@
       "pubDate": "2026-12-12T16:02:49.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "pubDate": "2026-12-12T16:00:00.000Z"
-    },
-    {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
       "title": "CarPlay now has two different Claude apps",
@@ -136,53 +325,11 @@
       "pubDate": "2026-12-12T15:27:06.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "pubDate": "2026-12-12T15:00:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else",
-      "url": "https://9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else/",
-      "pubDate": "2026-12-12T14:19:00.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More",
       "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
       "pubDate": "2026-12-12T14:00:13.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "pubDate": "2026-12-12T14:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Time to get back into Fortnite",
-      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "pubDate": "2026-12-12T13:00:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
-      "url": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
-      "pubDate": "2026-12-12T12:56:14.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "pubDate": "2026-12-12T12:00:00.000Z"
     },
     {
       "source": "AppleInsider",
@@ -199,20 +346,6 @@
       "pubDate": "2026-12-12T00:17:48.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "pubDate": "2026-12-11T23:13:05.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple Pay gets you 35% off Domino’s pizza and more this weekend",
-      "url": "https://9to5mac.com/2026/12/11/apple-pay-dominos-pizza-35-percent-off/",
-      "pubDate": "2026-12-11T22:44:09.000Z"
-    },
-    {
       "source": "Six Colors",
       "sourceHomepage": "https://sixcolors.com",
       "title": "Voyager 1 speaks again, thanks to an ancient bug fix ↦",
@@ -220,137 +353,11 @@
       "pubDate": "2026-12-11T22:42:33.000Z"
     },
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Pay Users Can Get 35% Off Domino's This Weekend",
-      "url": "https://www.macrumors.com/2026/12/11/apple-pay-promo-dominos/",
-      "pubDate": "2026-12-11T22:14:29.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend",
-      "url": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
-      "pubDate": "2026-12-11T21:46:03.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
-      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-      "pubDate": "2026-12-11T20:57:16.000Z"
-    },
-    {
       "source": "Six Colors",
       "sourceHomepage": "https://sixcolors.com",
       "title": "(Sponsor) Magic Lasso Adblock: 2.0x faster web browsing in Safari",
       "url": "https://sixcolors.com/sponsor/2026/12/magic-lasso-adblock-2-0x-faster-web-browsing-in-safari-29/",
       "pubDate": "2026-12-11T17:00:20.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "The MacRumors Show: Looking Back on 5 Years of the Podcast",
-      "url": "https://www.macrumors.com/2026/12/11/the-macrumors-show-looking-back-on-5-years/",
-      "pubDate": "2026-12-11T16:37:18.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "How to watch Apple TV '12 12 12' on Saturday December 12 for free",
-      "url": "https://appleinsider.com/articles/26/12/11/how-to-watch-apple-tv-12-12-12-on-saturday-december-12-for-free?utm_source=rss",
-      "pubDate": "2026-12-11T16:04:02.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "iPhone Air 2 could be the last of its kind, no iPhone Air 3 planned",
-      "url": "https://appleinsider.com/articles/26/12/11/iphone-air-2-could-be-the-last-of-its-kind-no-iphone-air-3-planned?utm_source=rss",
-      "pubDate": "2026-12-11T15:58:56.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "AirPort Base Stations: Will Apple Ever Release Wi-Fi Routers Again?",
-      "url": "https://www.macrumors.com/2026/12/11/will-apple-bring-back-airport-routers/",
-      "pubDate": "2026-12-11T15:32:28.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Holiday Mac mini deals deliver prices as low as $779",
-      "url": "https://appleinsider.com/articles/26/12/11/holiday-mac-mini-deals-deliver-prices-as-low-as-779?utm_source=rss",
-      "pubDate": "2026-12-11T15:11:30.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Watch Series 12 All-Time Low Prices Beginning to Slip, Get One at $99 Off for Christmas",
-      "url": "https://www.macrumors.com/2026/12/11/apple-watch-series-12-99-off/",
-      "pubDate": "2026-12-11T14:57:15.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "GTA VI mod puts playable iPhone games inside its virtual smartphone",
-      "url": "https://appleinsider.com/articles/26/12/11/gta-vi-mod-puts-playable-iphone-games-inside-its-virtual-smartphone?utm_source=rss",
-      "pubDate": "2026-12-11T14:42:07.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Rumored iPhone 21 'Privacy Island' could hide Live Activities and more",
-      "url": "https://appleinsider.com/articles/26/12/11/rumored-iphone-21-privacy-island-could-hide-live-activities-and-more?utm_source=rss",
-      "pubDate": "2026-12-11T14:03:51.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
-      "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
-      "pubDate": "2026-12-11T14:02:53.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "A decade of wins & controversies with guest Neil Hughes on the AppleInsider Podcast",
-      "url": "https://appleinsider.com/articles/26/12/11/a-decade-of-wins-controversies-with-guest-neil-hughes-on-the-appleinsider-podcast?utm_source=rss",
-      "pubDate": "2026-12-11T13:55:44.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple's (RED) AirPods Max 2 Hits New Low Price of $429",
-      "url": "https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price/",
-      "pubDate": "2026-12-11T13:49:04.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "iPhone 14 & Apple Watch Series 9 can run inside an Android app",
-      "url": "https://appleinsider.com/articles/26/12/11/iphone-14-apple-watch-series-9-can-run-inside-an-android-app?utm_source=rss",
-      "pubDate": "2026-12-11T13:32:47.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Discord Phoenix ditches Electron for Rust",
-      "url": "https://appleinsider.com/articles/26/12/11/discord-phoenix-ditches-electron-for-rust?utm_source=rss",
-      "pubDate": "2026-12-11T13:04:22.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "iPhone 21 Could Feature a 'Privacy Island' to Hide On-Screen Content",
-      "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/",
-      "pubDate": "2026-12-11T12:56:53.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple HomeView review one month later: A winning passive computing play",
-      "url": "https://appleinsider.com/articles/26/12/11/apple-homeview-review-one-month-later-a-winning-passive-computing-play?utm_source=rss",
-      "pubDate": "2026-12-11T12:30:49.000Z"
     },
     {
       "source": "Six Colors",
@@ -365,13 +372,6 @@
       "title": "(Podcast) Clockwise 686: Separating the Ick",
       "url": "https://sixcolors.com/podcast/2026/12/clockwise-686-separating-the-ick/",
       "pubDate": "2026-12-09T19:04:00.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "(Podcast) The Rebound 628: That Baby Is Shredded",
-      "url": "https://sixcolors.com/podcast/2026/12/the-rebound-628-that-baby-is-shredded/",
-      "pubDate": "2026-12-09T19:00:00.000Z"
     }
   ]
 }
