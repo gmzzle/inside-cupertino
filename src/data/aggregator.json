@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:07:40.596Z",
+  "generatedAt": "2026-12-17T05:55:41.765Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,55 @@
     }
   ],
   "items": [
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "pubDate": "2026-12-17T03:34:28.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "$119 lab test for Apple Health from Quest Diagnostics Labs now available",
+      "url": "https://appleinsider.com/articles/26/12/17/119-lab-test-for-apple-health-from-quest-diagnostics-labs-now-available?utm_source=rss",
+      "pubDate": "2026-12-17T02:09:37.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "LG Indoor Cam review: A sleek & reliable camera for Apple Home with a polished experience",
+      "url": "https://appleinsider.com/articles/26/12/17/lg-indoor-cam-review-a-sleek-reliable-camera-for-apple-home-with-a-polished-experience?utm_source=rss",
+      "pubDate": "2026-12-17T00:45:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Experience the effects of climate change in the Arctic on Apple Vision Pro",
+      "url": "https://appleinsider.com/articles/26/12/17/experience-the-effects-of-climate-change-in-the-arctic-on-apple-vision-pro?utm_source=rss",
+      "pubDate": "2026-12-17T00:36:20.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Epic isn't getting documentation it wants from Apple, and is mad about it",
+      "url": "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint?utm_source=rss",
+      "pubDate": "2026-12-17T00:25:50.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Entering your passcode in public may be less safe thanks to AI",
+      "url": "https://appleinsider.com/articles/26/12/17/entering-your-passcode-in-public-may-be-less-safe-thanks-to-ai?utm_source=rss",
+      "pubDate": "2026-12-17T00:09:29.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+      "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+      "pubDate": "2026-12-17T00:09:01.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -57,13 +106,6 @@
       "title": "This Apple Podcasts feature is useful even if you use another podcast app",
       "url": "https://9to5mac.com/2026/12/16/this-apple-podcasts-feature-is-useful-even-if-you-use-another-podcast-app/",
       "pubDate": "2026-12-16T22:02:57.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple's document handling in Epic vs Apple lawsuit subject of yet another Epic complaint",
-      "url": "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint?utm_source=rss",
-      "pubDate": "2026-12-16T22:01:48.000Z"
     },
     {
       "source": "MacRumors",
@@ -171,13 +213,6 @@
       "pubDate": "2026-12-16T19:16:22.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
-      "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
-      "pubDate": "2026-12-16T19:05:33.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
@@ -190,13 +225,6 @@
       "title": "Apple Vision Pro in very short supply at retail and online",
       "url": "https://appleinsider.com/articles/26/12/16/apple-vision-pro-in-very-short-supply-at-retail-and-online?utm_source=rss",
       "pubDate": "2026-12-16T18:42:59.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple Vision Pro now nearly impossible to buy without long wait",
-      "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
-      "pubDate": "2026-12-16T18:37:47.000Z"
     },
     {
       "source": "The Verge",
@@ -271,13 +299,6 @@
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple extends long-running partnership with Micron to fabricate RAM in the US",
-      "url": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us?utm_source=rss",
-      "pubDate": "2026-12-16T16:23:25.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
       "title": "Save $400 on Apple's 1TB M5 MacBook Air",
       "url": "https://appleinsider.com/articles/26/12/16/save-400-on-apples-1tb-m5-macbook-air?utm_source=rss",
       "pubDate": "2026-12-16T16:19:07.000Z"
@@ -325,13 +346,6 @@
       "pubDate": "2026-12-16T14:34:20.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple already wants to expand its Iowa data center",
-      "url": "https://appleinsider.com/articles/26/12/16/apple-already-wants-to-expand-its-iowa-data-center?utm_source=rss",
-      "pubDate": "2026-12-16T14:03:47.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
@@ -339,25 +353,11 @@
       "pubDate": "2026-12-16T13:59:05.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple Watch key to one man running 87 marathons, generating $17 million for charities",
-      "url": "https://appleinsider.com/articles/26/12/16/apple-watch-key-to-one-man-running-87-marathons-generating-17-million-for-charities?utm_source=rss",
-      "pubDate": "2026-12-16T12:46:08.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Fixes Over 200 Security Vulnerabilities on Older Macs",
       "url": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",
       "pubDate": "2026-12-16T12:08:35.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Get your Apple Store order in by December 22 in the US",
-      "url": "https://appleinsider.com/articles/26/12/16/get-your-apple-store-order-in-by-december-22-in-the-us?utm_source=rss",
-      "pubDate": "2026-12-16T11:52:29.000Z"
     },
     {
       "source": "Six Colors",
