@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:21:28.821Z",
+  "generatedAt": "2026-12-18T09:40:04.748Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
+      "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
+      "pubDate": "2026-12-18T03:18:29.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+      "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+      "pubDate": "2026-12-18T02:58:07.000Z"
+    },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
@@ -269,13 +283,6 @@
       "pubDate": "2026-12-17T18:35:20.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
-      "url": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
-      "pubDate": "2026-12-17T18:34:17.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "Google Finance gives iPhone investors more than Apple Stocks can",
@@ -325,25 +332,11 @@
       "pubDate": "2026-12-17T15:36:57.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Patched iPhone flaw let apps access the camera without the privacy indicator",
-      "url": "https://appleinsider.com/articles/26/12/17/patched-iphone-flaw-let-apps-access-the-camera-without-the-privacy-indicator?utm_source=rss",
-      "pubDate": "2026-12-17T15:31:07.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas",
       "url": "https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/",
       "pubDate": "2026-12-17T14:58:34.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Epic Games Claims Apple Withheld Hundreds of App Store Documents",
-      "url": "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
-      "pubDate": "2026-12-17T13:24:12.000Z"
     },
     {
       "source": "Six Colors",
@@ -372,6 +365,13 @@
       "title": "(Podcast) Designed in California 22: Siberia (Part 5, The Exit of Steve Jobs)",
       "url": "https://sixcolors.com/podcast/2026/12/designed-in-california-22-siberia-part-5-the-exit-of-steve-jobs/",
       "pubDate": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Podcast) The Rebound 629: Regurmantating",
+      "url": "https://sixcolors.com/podcast/2026/12/the-rebound-629-regurmantating/",
+      "pubDate": "2026-12-16T08:00:00.000Z"
     }
   ]
 }
