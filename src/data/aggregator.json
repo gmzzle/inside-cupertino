@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:39:22.968Z",
+  "generatedAt": "2026-12-19T21:22:13.247Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,34 @@
     }
   ],
   "items": [
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+      "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+      "pubDate": "2026-12-19T20:55:20.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+      "url": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
+      "pubDate": "2026-12-19T20:30:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "pubDate": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+      "pubDate": "2026-12-19T17:55:45.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -56,7 +84,7 @@
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
       "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
-      "pubDate": "2026-12-19T15:34:46.000Z"
+      "pubDate": "2026-12-19T15:34:35.000Z"
     },
     {
       "source": "The Verge",
@@ -206,32 +234,11 @@
       "pubDate": "2026-12-18T21:34:12.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-      "pubDate": "2026-12-18T20:42:33.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Ordered to Pay $2 in Legal Dispute",
       "url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/",
       "pubDate": "2026-12-18T20:40:17.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
-      "url": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
-      "pubDate": "2026-12-18T20:30:50.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple TV has five hit shows named TV’s best of the year",
-      "url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
-      "pubDate": "2026-12-18T19:58:53.000Z"
     },
     {
       "source": "AppleInsider",
@@ -316,13 +323,6 @@
       "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
       "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
       "pubDate": "2026-12-18T15:46:59.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "pubDate": "2026-12-18T15:21:38.000Z"
     },
     {
       "source": "AppleInsider",
