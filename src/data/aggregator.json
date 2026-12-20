@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:22:29.729Z",
+  "generatedAt": "2026-12-20T18:26:05.667Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,55 @@
     }
   ],
   "items": [
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "pubDate": "2026-12-20T18:00:00.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+      "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
+      "pubDate": "2026-12-20T17:44:44.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
+      "pubDate": "2026-12-20T17:17:42.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple TV's 'Silo' spinoff could be called 'Evergreen'",
+      "url": "https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen?utm_source=rss",
+      "pubDate": "2026-12-20T17:04:30.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Muse will harvest your interests to fuel Meta's ad machine",
+      "url": "https://appleinsider.com/articles/26/12/20/muse-will-harvest-your-interests-to-fuel-metas-ad-machine?utm_source=rss",
+      "pubDate": "2026-12-20T15:48:55.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "pubDate": "2026-12-20T14:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "pubDate": "2026-12-20T13:00:00.000Z"
+    },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
@@ -192,46 +241,11 @@
       "pubDate": "2026-12-19T01:15:37.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "pubDate": "2026-12-18T23:47:42.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
-      "url": "https://9to5mac.com/2026/12/18/daily-december-18-2026/",
-      "pubDate": "2026-12-18T23:46:40.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
       "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
       "pubDate": "2026-12-18T23:07:29.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "pubDate": "2026-12-18T23:04:08.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple News+ puzzles are now available in more countries",
-      "url": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/",
-      "pubDate": "2026-12-18T22:42:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "pubDate": "2026-12-18T22:37:33.000Z"
     },
     {
       "source": "MacRumors",
@@ -344,20 +358,6 @@
       "title": "iCloud storage on iPhone explained: How to free storage in iOS 27",
       "url": "https://appleinsider.com/inside/ios-27/tips/icloud-storage-on-iphone-explained-how-to-free-storage-in-ios-27?utm_source=rss",
       "pubDate": "2026-12-18T12:54:58.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "iPhone Air 2 will gain dual cameras at the cost of becoming thicker",
-      "url": "https://appleinsider.com/articles/26/12/18/iphone-air-2-will-gain-dual-cameras-at-the-cost-of-becoming-thicker?utm_source=rss",
-      "pubDate": "2026-12-18T11:30:29.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "iPhone 18e will gain a Dynamic Island because it shares the iPhone 18's design",
-      "url": "https://appleinsider.com/articles/26/12/18/iphone-18e-will-gain-a-dynamic-island-because-it-shares-the-iphone-18s-design?utm_source=rss",
-      "pubDate": "2026-12-18T11:10:29.000Z"
     },
     {
       "source": "Six Colors",
