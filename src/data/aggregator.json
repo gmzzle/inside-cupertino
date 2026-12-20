@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:23:47.483Z",
+  "generatedAt": "2026-12-20T13:22:29.729Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "pubDate": "2026-12-20T11:59:15.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -246,13 +253,6 @@
       "title": "Apple CarPlay users can now put Grok Bot to work",
       "url": "https://appleinsider.com/articles/26/12/18/apple-carplay-users-can-now-put-grok-bot-to-work?utm_source=rss",
       "pubDate": "2026-12-18T19:01:47.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "pubDate": "2026-12-18T19:01:12.000Z"
     },
     {
       "source": "Six Colors",
