@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:22:13.247Z",
+  "generatedAt": "2026-12-20T01:00:14.376Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple says its Siri team is building the ‘next generation of agents’",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+      "pubDate": "2026-12-19T22:11:01.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -225,13 +232,6 @@
       "title": "Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera",
       "url": "https://www.macrumors.com/review/petlibro-luma/",
       "pubDate": "2026-12-18T21:55:42.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
-      "url": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
-      "pubDate": "2026-12-18T21:34:12.000Z"
     },
     {
       "source": "MacRumors",
