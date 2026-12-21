@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:09:51.989Z",
+  "generatedAt": "2026-12-21T08:58:25.459Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "AirPods Max 2 return to record-low $399 during Amazon's last-minute sale",
+      "url": "https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss",
+      "pubDate": "2026-12-21T08:27:34.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Sunday Reboot: Lessons learned and Santa vs Privacy",
+      "url": "https://appleinsider.com/articles/26/12/21/sunday-reboot-lessons-learned-and-santa-vs-privacy?utm_source=rss",
+      "pubDate": "2026-12-21T02:53:56.000Z"
+    },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
@@ -178,13 +192,6 @@
       "pubDate": "2026-12-19T16:30:57.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "AirPods Max 2 return to record-low $399 during Amazon's last-minute sale",
-      "url": "https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss",
-      "pubDate": "2026-12-19T16:19:56.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
@@ -311,25 +318,11 @@
       "pubDate": "2026-12-18T18:52:34.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "You can now talk to your OpenAI Dot using just your Apple Watch",
-      "url": "https://appleinsider.com/articles/26/12/18/you-can-now-talk-to-your-openai-dot-using-just-your-apple-watch?utm_source=rss",
-      "pubDate": "2026-12-18T18:19:39.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "The MacRumors Show: 2026 Year-in-Review",
       "url": "https://www.macrumors.com/2026/12/18/the-macrumors-show-2026-year-in-review/",
       "pubDate": "2026-12-18T17:30:12.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple talks patent infringement fine down from $110 million to just $2",
-      "url": "https://appleinsider.com/articles/26/12/18/apple-talks-patent-infringement-fine-down-from-110-million-to-just-2?utm_source=rss",
-      "pubDate": "2026-12-18T17:21:10.000Z"
     },
     {
       "source": "MacRumors",
@@ -365,6 +358,13 @@
       "title": "Kodak SlideTag: a square of hybrid nostalgia with AirTag tracking",
       "url": "https://sixcolors.com/post/2026/12/kodak-slidetag-a-square-of-hybrid-nostalgia-with-airtag-tracking/",
       "pubDate": "2026-12-17T16:00:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Best app to fix blurry videos, restore old photos, upscale and enhance to 4K or 10K quality",
+      "url": "https://appleinsider.com/articles/26/12/17/best-app-to-fix-blurry-videos-restore-old-photos-upscale-and-enhance-to-4k-or-10k-quality?utm_source=rss",
+      "pubDate": "2026-12-17T14:03:48.000Z"
     },
     {
       "source": "Six Colors",
