@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:26:38.515Z",
+  "generatedAt": "2026-12-21T02:09:51.989Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "pubDate": "2026-12-21T02:03:04.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -239,13 +246,6 @@
       "title": "Get into Mac gaming with these massive holiday discounts",
       "url": "https://appleinsider.com/articles/26/12/19/get-into-mac-gaming-with-these-massive-holiday-discounts?utm_source=rss",
       "pubDate": "2026-12-19T13:08:18.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "pubDate": "2026-12-19T13:00:00.000Z"
     },
     {
       "source": "MacRumors",
