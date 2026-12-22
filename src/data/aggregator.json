@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:28:30.121Z",
+  "generatedAt": "2026-12-22T08:57:35.730Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "How to hide the Mac menu bar icon Apple won't let you turn off",
+      "url": "https://appleinsider.com/articles/26/12/22/how-to-hide-the-mac-menu-bar-icon-apple-wont-let-you-turn-off?utm_source=rss",
+      "pubDate": "2026-12-22T03:53:51.000Z"
+    },
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
@@ -295,13 +302,6 @@
       "title": "Anti-BBC Christmas song reinstated on Apple Music",
       "url": "https://appleinsider.com/articles/26/12/21/anti-bbc-christmas-song-reinstated-on-apple-music?utm_source=rss",
       "pubDate": "2026-12-21T16:28:46.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "iPhone 18 rumored to get cheaper glass back to cut costs",
-      "url": "https://appleinsider.com/articles/26/12/21/iphone-18-rumored-to-get-cheaper-glass-back-to-cut-costs?utm_source=rss",
-      "pubDate": "2026-12-21T16:14:48.000Z"
     },
     {
       "source": "MacRumors",
