@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:21:33.932Z",
+  "generatedAt": "2026-12-23T22:59:40.861Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -24,9 +24,149 @@
   ],
   "items": [
     {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Apple insists Epic is demanding files irrelevant to the legal battle",
+      "url": "https://appleinsider.com/articles/26/12/23/apple-insists-epic-is-asking-for-files-irrelevant-to-the-companies-lawsuit?utm_source=rss",
+      "pubDate": "2026-12-23T22:27:36.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "pubDate": "2026-12-23T22:26:32.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "pubDate": "2026-12-23T21:40:44.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+      "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
+      "pubDate": "2026-12-23T21:18:04.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple details age assurance requirements for California, Alabama rollout paused",
+      "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
+      "pubDate": "2026-12-23T21:11:01.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "pubDate": "2026-12-23T21:09:22.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "How to use SteamCMD to install game servers using macOS Terminal",
+      "url": "https://appleinsider.com/inside/macos/tips/how-to-use-steamcmd-to-install-game-servers-using-macos-terminal?utm_source=rss",
+      "pubDate": "2026-12-23T20:36:34.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple says Epic’s document review fails to prove it withheld key records",
+      "url": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/",
+      "pubDate": "2026-12-23T20:19:41.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
+      "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/",
+      "pubDate": "2026-12-23T19:45:07.000Z"
+    },
+    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple's TikTok Account Apparently Hacked",
+      "title": "Apple TV Show 'Severance' Now Has Playing Cards",
+      "url": "https://www.macrumors.com/2026/12/23/severance-playing-cards/",
+      "pubDate": "2026-12-23T19:30:31.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
+      "pubDate": "2026-12-23T19:05:42.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+      "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/",
+      "pubDate": "2026-12-23T18:58:42.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "My favorite and least favorite iPhone Duo accessories so far",
+      "url": "https://sixcolors.com/post/2026/12/my-favorite-and-least-favorite-iphone-duo-accessories-so-far/",
+      "pubDate": "2026-12-23T18:56:50.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "pubDate": "2026-12-23T18:47:35.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+      "url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+      "pubDate": "2026-12-23T18:46:02.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
+      "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
+      "pubDate": "2026-12-23T18:09:26.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple Home has two new products launching next year, here’s what’s coming",
+      "url": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
+      "pubDate": "2026-12-23T18:02:27.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "AirPods with cameras might be Apple's Siri AI gateway drug",
+      "url": "https://appleinsider.com/articles/26/12/23/airpods-with-cameras-might-be-apples-siri-ai-gateway-drug?utm_source=rss",
+      "pubDate": "2026-12-23T17:49:04.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "Better living through clipboard history ↦",
+      "url": "https://sixcolors.com/link/2026/12/better-living-through-clipboard-history/",
+      "pubDate": "2026-12-23T17:39:12.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "My favorite media of 2026",
+      "url": "https://sixcolors.com/post/2026/12/my-favorite-media-of-2026/",
+      "pubDate": "2026-12-23T17:26:44.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
       "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
       "pubDate": "2026-12-23T17:09:03.000Z"
     },
@@ -136,13 +276,6 @@
       "pubDate": "2026-12-23T15:43:49.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
-      "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/",
-      "pubDate": "2026-12-23T15:38:28.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "iPhone Duo 2 rumored to get iPhone 18 Pro-like camera island",
@@ -150,23 +283,9 @@
       "pubDate": "2026-12-23T15:33:35.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
-      "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
-      "pubDate": "2026-12-23T15:19:47.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "iPhone 20 Pro: Three new features coming next year",
-      "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
-      "pubDate": "2026-12-23T15:19:29.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
       "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
       "pubDate": "2026-12-23T15:15:42.000Z"
     },
@@ -220,32 +339,11 @@
       "pubDate": "2026-12-23T13:39:58.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "pubDate": "2026-12-23T13:30:00.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "Revisit Susan Kare's famous Chicago font from the original Macintosh",
       "url": "https://appleinsider.com/articles/26/12/23/revisit-susan-kares-famous-chicago-font-from-the-original-macintosh?utm_source=rss",
       "pubDate": "2026-12-23T13:22:24.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Are you wasting money on subscriptions? Make these three checks",
-      "url": "https://9to5mac.com/2026/12/23/are-you-wasting-money-on-subscriptions-make-these-three-checks/",
-      "pubDate": "2026-12-23T13:16:40.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The year wearables got creepy",
-      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "pubDate": "2026-12-23T13:00:00.000Z"
     },
     {
       "source": "MacRumors",
@@ -262,20 +360,6 @@
       "pubDate": "2026-12-23T12:43:20.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "pubDate": "2026-12-23T12:30:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
-      "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
-      "pubDate": "2026-12-23T12:23:16.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Reportedly Rejects BOE's Plan to Split iPad Air OLED Production",
@@ -288,90 +372,6 @@
       "title": "(Podcast) Designed in California 23: Favorite Commercials (Part 1)",
       "url": "https://sixcolors.com/podcast/2026/12/designed-in-california-23-favorite-commercials-part-1/",
       "pubDate": "2026-12-23T10:00:00.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "This free Mac app lets you fling snow off your Dock and windows",
-      "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
-      "pubDate": "2026-12-23T03:34:27.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
-      "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
-      "pubDate": "2026-12-23T02:08:58.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
-      "url": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
-      "pubDate": "2026-12-23T00:53:40.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Anyone can buy your home address right now – here’s how to fix that",
-      "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
-      "pubDate": "2026-12-22T23:00:00.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
-      "url": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
-      "pubDate": "2026-12-22T22:24:53.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Don't let Claude save your website passwords even though it can",
-      "url": "https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can?utm_source=rss",
-      "pubDate": "2026-12-22T21:07:32.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Seeds Revised First Betas of iOS 27.4 and More",
-      "url": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/",
-      "pubDate": "2026-12-22T18:49:56.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "App Report: Something for everyone",
-      "url": "https://sixcolors.com/post/2026/12/app-report-something-for-everyone/",
-      "pubDate": "2026-12-22T18:00:00.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "(Podcast) The Rebound 630: Get Your Kvetch In",
-      "url": "https://sixcolors.com/podcast/2026/12/the-rebound-630-get-your-kvetch-in/",
-      "pubDate": "2026-12-22T08:00:00.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "(Podcast) Upgrade 651: Sometimes You’re in San Jose",
-      "url": "https://sixcolors.com/podcast/2026/12/upgrade-651-sometimes-youre-in-san-jose/",
-      "pubDate": "2026-12-21T23:27:00.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "Should you upgrade to a 4th-generation Apple TV 4K?",
-      "url": "https://sixcolors.com/post/2026/12/should-you-upgrade-to-a-4th-generation-apple-tv-4k/",
-      "pubDate": "2026-12-21T18:00:00.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "(Sponsor) Obscura VPN: What if Private Relay worked for every app?",
-      "url": "https://sixcolors.com/feed-only/2026/12/obscura-vpn-what-if-private-relay-worked-for-every-app-2/",
-      "pubDate": "2026-12-21T17:00:09.000Z"
     }
   ]
 }
