@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:59:49.241Z",
+  "generatedAt": "2026-12-23T02:24:40.260Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,55 @@
     }
   ],
   "items": [
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
+      "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+      "pubDate": "2026-12-23T02:08:58.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
+      "url": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+      "pubDate": "2026-12-23T00:53:40.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Anyone can buy your home address right now – here’s how to fix that",
+      "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
+      "pubDate": "2026-12-22T23:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "pubDate": "2026-12-22T22:54:35.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+      "pubDate": "2026-12-22T22:26:02.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
+      "url": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
+      "pubDate": "2026-12-22T22:24:53.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+      "pubDate": "2026-12-22T22:00:35.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -80,20 +129,6 @@
       "pubDate": "2026-12-22T20:20:17.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Claude can now sign in to websites for you on iPhone and Mac",
-      "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
-      "pubDate": "2026-12-22T20:07:05.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
-      "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
-      "pubDate": "2026-12-22T19:55:35.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -108,13 +143,6 @@
       "pubDate": "2026-12-22T19:33:44.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-      "pubDate": "2026-12-22T19:15:11.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "Revised first betas arrive for iOS 27.4, macOS 27.4",
@@ -122,25 +150,11 @@
       "pubDate": "2026-12-22T19:05:32.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
-      "url": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
-      "pubDate": "2026-12-22T18:57:02.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Seeds Revised First Betas of iOS 27.4 and More",
       "url": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/",
       "pubDate": "2026-12-22T18:49:56.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-      "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-      "pubDate": "2026-12-22T18:44:17.000Z"
     },
     {
       "source": "Six Colors",
@@ -318,25 +332,11 @@
       "pubDate": "2026-12-22T13:00:00.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Hackers extorting Apple, threaten mass leaks if they aren't paid",
-      "url": "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid?utm_source=rss",
-      "pubDate": "2026-12-22T12:59:16.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple Pay Adds Installment Plans in the UAE",
       "url": "https://www.macrumors.com/2026/12/22/apple-pay-adds-installment-plans-in-the-uae/",
       "pubDate": "2026-12-22T12:51:38.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The danger in Surprise",
-      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "pubDate": "2026-12-22T12:30:00.000Z"
     },
     {
       "source": "MacRumors",
@@ -346,11 +346,11 @@
       "pubDate": "2026-12-22T12:18:04.000Z"
     },
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Arc Browser for Mac and Windows Shuts Down Today",
-      "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
-      "pubDate": "2026-12-22T09:00:08.000Z"
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Podcast) The Rebound 630: Get Your Kvetch In",
+      "url": "https://sixcolors.com/podcast/2026/12/the-rebound-630-get-your-kvetch-in/",
+      "pubDate": "2026-12-22T08:00:00.000Z"
     },
     {
       "source": "Six Colors",
