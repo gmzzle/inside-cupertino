@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:18:21.094Z",
+  "generatedAt": "2026-12-24T11:30:55.139Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,41 @@
     }
   ],
   "items": [
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "pubDate": "2026-12-24T11:27:03.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
+      "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
+      "pubDate": "2026-12-24T11:02:31.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "pubDate": "2026-12-24T10:50:37.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "How to Keep Christmas Songs Out of Your Apple Music Replay",
+      "url": "https://www.macrumors.com/2026/12/24/keep-christmas-songs-out-of-replay/",
+      "pubDate": "2026-12-24T09:00:11.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "How to get your 2026 Apple Music Replay playlist",
+      "url": "https://appleinsider.com/inside/apple-music/tips/how-to-get-your-2023-apple-music-replay-playlist?utm_source=rss",
+      "pubDate": "2026-12-24T03:54:59.000Z"
+    },
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
@@ -304,13 +339,6 @@
       "pubDate": "2026-12-23T15:56:03.000Z"
     },
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Amazon Offering Christmas Day Delivery (and Record Lows) on PROLED MacBook Pro and MacBook Air",
-      "url": "https://www.macrumors.com/2026/12/23/amazon-christmas-macbooks/",
-      "pubDate": "2026-12-23T15:47:14.000Z"
-    },
-    {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
       "title": "Apple vs OpenAI corporate espionage suit: The story so far",
@@ -337,34 +365,6 @@
       "title": "Claude is refusing to do a ton of math now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "pubDate": "2026-12-23T15:13:22.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "pubDate": "2026-12-23T15:00:00.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Claims of poor OLED MacBook Pro sales aren't supported by evidence",
-      "url": "https://appleinsider.com/articles/26/12/23/claims-of-poor-oled-macbook-pro-sales-arent-supported-by-evidence?utm_source=rss",
-      "pubDate": "2026-12-23T14:57:44.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
-      "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
-      "pubDate": "2026-12-23T14:31:34.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "pubDate": "2026-12-23T14:03:21.000Z"
     },
     {
       "source": "Six Colors",
