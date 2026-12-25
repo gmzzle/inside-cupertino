@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:28:51.108Z",
+  "generatedAt": "2026-12-25T06:05:55.113Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+      "pubDate": "2026-12-25T01:33:46.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -70,7 +77,7 @@
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
       "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
-      "pubDate": "2026-12-24T19:27:50.000Z"
+      "pubDate": "2026-12-24T19:27:39.000Z"
     },
     {
       "source": "AppleInsider",
@@ -344,13 +351,6 @@
       "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
       "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
       "pubDate": "2026-12-23T21:09:22.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple says Epic’s document review fails to prove it withheld key records",
-      "url": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/",
-      "pubDate": "2026-12-23T20:19:41.000Z"
     },
     {
       "source": "Six Colors",
