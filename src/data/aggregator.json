@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:52:20.188Z",
+  "generatedAt": "2026-12-25T19:51:52.186Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Unwrapped New AirPods? Try These 5 Tips First",
+      "url": "https://www.macrumors.com/2026/12/25/new-airpods-5-tips/",
+      "pubDate": "2026-12-25T15:00:13.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "How to get started with the new iPhone you got for Christmas",
+      "url": "https://appleinsider.com/inside/iphone/tips/how-to-get-started-with-the-new-iphone-you-got-for-christmas?utm_source=rss",
+      "pubDate": "2026-12-25T14:43:19.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
+      "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
+      "pubDate": "2026-12-25T14:29:45.000Z"
+    },
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
@@ -241,13 +262,6 @@
       "pubDate": "2026-12-24T15:30:00.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Someone got macOS running on an Oppo tablet",
-      "url": "https://appleinsider.com/articles/26/12/24/someone-got-macos-running-on-an-oppo-tablet?utm_source=rss",
-      "pubDate": "2026-12-24T15:11:53.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
@@ -260,13 +274,6 @@
       "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
       "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
       "pubDate": "2026-12-24T14:56:39.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "How HomeView could deliver the smart home success HomePod never did",
-      "url": "https://appleinsider.com/articles/26/12/24/how-homeview-could-deliver-the-smart-home-success-homepod-never-did?utm_source=rss",
-      "pubDate": "2026-12-24T14:48:45.000Z"
     },
     {
       "source": "9to5Mac",
@@ -295,13 +302,6 @@
       "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
       "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
       "pubDate": "2026-12-24T12:53:40.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple Issued Weather Forecasts in Japan Without a License",
-      "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/",
-      "pubDate": "2026-12-24T12:52:44.000Z"
     },
     {
       "source": "The Verge",
@@ -346,13 +346,6 @@
       "pubDate": "2026-12-23T21:18:04.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple details age assurance requirements for California, Alabama rollout paused",
-      "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
-      "pubDate": "2026-12-23T21:11:01.000Z"
-    },
-    {
       "source": "Six Colors",
       "sourceHomepage": "https://sixcolors.com",
       "title": "My favorite and least favorite iPhone Duo accessories so far",
@@ -372,6 +365,13 @@
       "title": "My favorite media of 2026",
       "url": "https://sixcolors.com/post/2026/12/my-favorite-media-of-2026/",
       "pubDate": "2026-12-23T17:26:44.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Podcast) Designed in California 23: Favorite Commercials (Part 1)",
+      "url": "https://sixcolors.com/podcast/2026/12/designed-in-california-23-favorite-commercials-part-1/",
+      "pubDate": "2026-12-23T10:00:00.000Z"
     }
   ]
 }
