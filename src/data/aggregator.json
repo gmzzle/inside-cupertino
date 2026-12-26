@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:51:52.186Z",
+  "generatedAt": "2026-12-26T00:02:46.842Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+      "pubDate": "2026-12-25T22:28:40.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Is Apple One still worth it in 2027? We did the math.",
+      "url": "https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss",
+      "pubDate": "2026-12-25T21:14:49.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+      "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
+      "pubDate": "2026-12-25T21:00:12.000Z"
+    },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
@@ -248,13 +269,6 @@
       "pubDate": "2026-12-24T16:02:00.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "MacBook Pro Christmas deals slash prices by up to $1,000",
-      "url": "https://appleinsider.com/articles/26/12/24/macbook-pro-christmas-deals-slash-prices-by-up-to-1000?utm_source=rss",
-      "pubDate": "2026-12-24T15:57:53.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
@@ -267,13 +281,6 @@
       "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
       "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
       "pubDate": "2026-12-24T14:59:53.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
-      "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
-      "pubDate": "2026-12-24T14:56:39.000Z"
     },
     {
       "source": "9to5Mac",
@@ -337,13 +344,6 @@
       "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
       "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
       "pubDate": "2026-12-23T22:26:32.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
-      "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
-      "pubDate": "2026-12-23T21:18:04.000Z"
     },
     {
       "source": "Six Colors",
