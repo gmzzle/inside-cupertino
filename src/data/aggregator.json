@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:10:08.858Z",
+  "generatedAt": "2026-12-26T18:07:06.316Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,76 @@
     }
   ],
   "items": [
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Year-end AirPods deals drive prices down to $99",
+      "url": "https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss",
+      "pubDate": "2026-12-26T17:56:44.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Five apps Malcolm Owen uses every day",
+      "url": "https://appleinsider.com/articles/26/12/26/five-apps-malcolm-owen-uses-every-day?utm_source=rss",
+      "pubDate": "2026-12-26T17:55:51.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Sponsor) Obscura VPN",
+      "url": "https://sixcolors.com/sponsor/2026/12/obscura-vpn-2/",
+      "pubDate": "2026-12-26T17:52:55.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
+      "url": "https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/",
+      "pubDate": "2026-12-26T16:51:27.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "What's on your desk as 2026 ends, William Gallagher?",
+      "url": "https://appleinsider.com/articles/26/12/26/whats-on-your-desk-as-2026-ends-william-gallagher?utm_source=rss",
+      "pubDate": "2026-12-26T16:12:40.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
+      "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
+      "pubDate": "2026-12-26T15:50:20.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "New Apple Watch for Christmas? Do these 6 things first",
+      "url": "https://appleinsider.com/articles/26/12/26/new-apple-watch-for-christmas-do-these-6-things-first?utm_source=rss",
+      "pubDate": "2026-12-26T14:40:43.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
+      "url": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
+      "pubDate": "2026-12-26T14:26:00.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+      "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+      "pubDate": "2026-12-26T14:00:13.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "What to do first with that new Apple Vision Pro under the Christmas Tree",
+      "url": "https://appleinsider.com/articles/26/12/26/what-to-do-first-with-that-new-apple-vision-pro-under-the-christmas-tree?utm_source=rss",
+      "pubDate": "2026-12-26T13:14:53.000Z"
+    },
     {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
@@ -143,13 +213,6 @@
       "pubDate": "2026-12-25T12:00:00.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple's best of 2026 & 2027 moonshots on the AppleInsider Podcast",
-      "url": "https://appleinsider.com/articles/26/12/25/apples-best-of-2026-2027-moonshots-on-the-appleinsider-podcast?utm_source=rss",
-      "pubDate": "2026-12-25T11:10:40.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
@@ -220,13 +283,6 @@
       "pubDate": "2026-12-24T19:27:39.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Happy holidays and Merry Christmas, from AppleInsider",
-      "url": "https://appleinsider.com/articles/26/12/24/happy-holidays-and-merry-christmas-from-appleinsider?utm_source=rss",
-      "pubDate": "2026-12-24T19:27:21.000Z"
-    },
-    {
       "source": "Six Colors",
       "sourceHomepage": "https://sixcolors.com",
       "title": "Apple TV quietly cancels four series ↦",
@@ -241,27 +297,6 @@
       "pubDate": "2026-12-24T18:51:53.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "'For All Mankind' spin-off among shows cancelled by Apple TV",
-      "url": "https://appleinsider.com/articles/26/12/24/for-all-mankind-spin-off-among-shows-cancelled-by-apple-tv?utm_source=rss",
-      "pubDate": "2026-12-24T18:32:39.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple to you: 'Quitting is comfortable. Don't give in.'",
-      "url": "https://appleinsider.com/articles/26/12/24/apple-to-you-quitting-is-comfortable-dont-give-in?utm_source=rss",
-      "pubDate": "2026-12-24T18:21:49.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "ARM Hackintosh with 128 cores hints at what Mac Pro could have been",
-      "url": "https://appleinsider.com/articles/26/12/24/arm-hackintosh-with-128-cores-hints-at-what-mac-pro-could-have-been?utm_source=rss",
-      "pubDate": "2026-12-24T18:10:55.000Z"
-    },
-    {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
       "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
@@ -274,20 +309,6 @@
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "pubDate": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Remember Apple's Christmas '12 Days of Gifts'?",
-      "url": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts/",
-      "pubDate": "2026-12-24T16:51:31.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "How to Record a Karaoke Video on Your iPhone",
-      "url": "https://www.macrumors.com/how-to/record-karaoke-video-iphone/",
-      "pubDate": "2026-12-24T16:45:06.000Z"
     },
     {
       "source": "The Verge",
@@ -318,25 +339,11 @@
       "pubDate": "2026-12-24T13:00:00.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-      "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
-      "pubDate": "2026-12-24T12:53:40.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
       "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "pubDate": "2026-12-24T12:34:55.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-      "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
-      "pubDate": "2026-12-24T12:32:38.000Z"
     },
     {
       "source": "Six Colors",
@@ -365,13 +372,6 @@
       "title": "(Podcast) Designed in California 23: Favorite Commercials (Part 1)",
       "url": "https://sixcolors.com/podcast/2026/12/designed-in-california-23-favorite-commercials-part-1/",
       "pubDate": "2026-12-23T10:00:00.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "App Report: Something for everyone",
-      "url": "https://sixcolors.com/post/2026/12/app-report-something-for-everyone/",
-      "pubDate": "2026-12-22T18:00:00.000Z"
     }
   ]
 }
