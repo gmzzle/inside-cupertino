@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:02:46.842Z",
+  "generatedAt": "2026-12-26T05:57:22.987Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+      "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/",
+      "pubDate": "2026-12-26T03:22:10.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "What the App Store reveals about how people spent Christmas Day",
+      "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+      "pubDate": "2026-12-26T03:14:29.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -276,13 +290,6 @@
       "pubDate": "2026-12-24T15:30:00.000Z"
     },
     {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
-      "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
-      "pubDate": "2026-12-24T14:59:53.000Z"
-    },
-    {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
@@ -337,13 +344,6 @@
       "title": "The FCC is retroactively banning ‘DJI white-label’ products",
       "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
       "pubDate": "2026-12-24T11:27:03.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
-      "pubDate": "2026-12-23T22:26:32.000Z"
     },
     {
       "source": "Six Colors",
