@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:39:22.568Z",
+  "generatedAt": "2026-12-30T22:07:55.497Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,132 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+      "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+      "pubDate": "2026-12-30T21:44:10.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
+      "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+      "pubDate": "2026-12-30T21:15:39.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "From RSS to AI, five apps Andrew Orr uses every day on his iPhone & iPad",
+      "url": "https://appleinsider.com/articles/26/12/30/from-rss-to-ai-five-apps-andrew-orr-uses-every-day-on-his-iphone-ipad?utm_source=rss",
+      "pubDate": "2026-12-30T20:49:05.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple TV to face new Brazilian content requirements starting in 2027",
+      "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
+      "pubDate": "2026-12-30T20:32:01.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Podcast) Clockwise 688: I Like My Friends",
+      "url": "https://sixcolors.com/podcast/2026/12/clockwise-688-i-like-my-friends/",
+      "pubDate": "2026-12-30T20:31:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Standout Display review: Fantastic portable monitor, but very expensive",
+      "url": "https://appleinsider.com/articles/26/12/30/standout-display-review-fantastic-portable-monitor-but-very-expensive?utm_source=rss",
+      "pubDate": "2026-12-30T19:51:45.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iOS 28: Three new iPhone features rumored for next year",
+      "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/",
+      "pubDate": "2026-12-30T19:45:59.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "iPhone malware hides data in big company logos",
+      "url": "https://appleinsider.com/articles/26/12/30/iphone-malware-hides-data-in-company-logo-images?utm_source=rss",
+      "pubDate": "2026-12-30T19:14:43.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
+      "url": "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/",
+      "pubDate": "2026-12-30T18:49:12.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "What date will John Ternus choose for Apple's WWDC 2027?",
+      "url": "https://appleinsider.com/articles/26/12/30/what-date-will-john-ternus-choose-for-apples-wwdc-2027?utm_source=rss",
+      "pubDate": "2026-12-30T18:45:05.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
+      "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
+      "pubDate": "2026-12-30T18:26:34.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "pubDate": "2026-12-30T18:25:25.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "App Report: Looking back, looking forward",
+      "url": "https://sixcolors.com/post/2026/12/app-report-looking-back-looking-forward/",
+      "pubDate": "2026-12-30T18:00:00.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "What's on your desk in 2026, Malcolm Owen?",
+      "url": "https://appleinsider.com/articles/26/12/30/whats-on-your-desk-in-2026-malcolm-owen?utm_source=rss",
+      "pubDate": "2026-12-30T17:59:43.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Snapchat settles child safety allegations with $500 million in payouts",
+      "url": "https://appleinsider.com/articles/26/12/30/snapchat-settles-child-safety-allegations-with-500-million-payouts?utm_source=rss",
+      "pubDate": "2026-12-30T17:55:24.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Yes, Apple is paying a lot more for RAM in 2027 but not because of deals today",
+      "url": "https://appleinsider.com/articles/26/12/30/yes-apple-is-paying-a-lot-more-for-ram-in-2027-but-not-because-of-deal-today?utm_source=rss",
+      "pubDate": "2026-12-30T17:34:56.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+      "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/",
+      "pubDate": "2026-12-30T16:51:19.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "2026 Apple year in review",
+      "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
+      "pubDate": "2026-12-30T16:46:44.000Z"
+    },
     {
       "source": "AppleInsider",
       "sourceHomepage": "https://appleinsider.com",
@@ -101,13 +227,6 @@
       "pubDate": "2026-12-30T14:28:47.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Titanium iPhone 20 Pro might be a hair smaller than iPhone 18 Pro",
-      "url": "https://appleinsider.com/articles/26/12/30/titanium-iphone-20-pro-might-be-a-hair-smaller-than-iphone-18-pro?utm_source=rss",
-      "pubDate": "2026-12-30T14:25:25.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
@@ -115,32 +234,11 @@
       "pubDate": "2026-12-30T14:00:00.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Update your Claude install to kill Anthropic's data theft",
-      "url": "https://appleinsider.com/articles/26/12/30/update-your-claude-install-to-kill-anthropics-data-theft?utm_source=rss",
-      "pubDate": "2026-12-30T13:21:53.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Codex Cloud iOS app previews creep closer to on-iPhone development",
-      "url": "https://appleinsider.com/articles/26/12/30/codex-cloud-ios-app-previews-creep-closer-to-on-iphone-development?utm_source=rss",
-      "pubDate": "2026-12-30T13:03:38.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "pubDate": "2026-12-30T13:00:00.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Take a look at HBO's new Harry Potter series - on Apple Maps",
-      "url": "https://appleinsider.com/articles/26/12/30/take-a-look-at-hbos-new-harry-potter-series---on-apple-maps?utm_source=rss",
-      "pubDate": "2026-12-30T12:18:43.000Z"
     },
     {
       "source": "9to5Mac",
@@ -227,48 +325,6 @@
       "pubDate": "2026-12-29T21:34:28.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
-      "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
-      "pubDate": "2026-12-29T21:16:50.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Google Gemini models stolen in major AI code breach",
-      "url": "https://appleinsider.com/articles/26/12/29/google-gemini-models-stolen-in-major-ai-code-breach?utm_source=rss",
-      "pubDate": "2026-12-29T20:45:32.000Z"
-    },
-    {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Apple is testing a visual cue for finding album images in your Photos library",
-      "url": "https://appleinsider.com/articles/26/12/29/apple-is-testing-a-visual-cue-for-finding-album-images-in-your-photos-library?utm_source=rss",
-      "pubDate": "2026-12-29T20:32:04.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "HomeView is getting a new wall mount option with one key advantage",
-      "url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
-      "pubDate": "2026-12-29T20:13:56.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "watchOS 27 has three new updates for Apple Watch faces",
-      "url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
-      "pubDate": "2026-12-29T20:11:12.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
-      "url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
-      "pubDate": "2026-12-29T20:00:35.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
@@ -281,13 +337,6 @@
       "title": "What some developers get wrong about iOS accessibility, and how to fix it ↦",
       "url": "https://sixcolors.com/link/2026/12/what-some-developers-get-wrong-about-ios-accessibility-and-how-to-fix-it/",
       "pubDate": "2026-12-29T19:20:03.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple TV’s latest canceled shows make sense, except for one",
-      "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
-      "pubDate": "2026-12-29T18:39:50.000Z"
     },
     {
       "source": "Six Colors",
@@ -318,60 +367,11 @@
       "pubDate": "2026-12-29T16:30:00.000Z"
     },
     {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "pubDate": "2026-12-29T16:04:50.000Z"
-    },
-    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
       "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/",
       "pubDate": "2026-12-29T14:40:34.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
-      "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/",
-      "pubDate": "2026-12-29T13:55:22.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
-      "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/",
-      "pubDate": "2026-12-29T12:05:29.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
-      "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
-      "pubDate": "2026-12-29T11:47:25.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "iPhone 18e Rumored to Feature Camera Control",
-      "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
-      "pubDate": "2026-12-29T11:10:53.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "Five more favorite novels of the year",
-      "url": "https://sixcolors.com/post/2026/12/five-more-favorite-novels-of-the-year/",
-      "pubDate": "2026-12-28T20:39:32.000Z"
-    },
-    {
-      "source": "Six Colors",
-      "sourceHomepage": "https://sixcolors.com",
-      "title": "The end of coding, or not ↦",
-      "url": "https://sixcolors.com/link/2026/12/the-end-of-coding-or-not/",
-      "pubDate": "2026-12-28T18:32:38.000Z"
     }
   ]
 }
