@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:07:55.497Z",
+  "generatedAt": "2026-12-31T02:45:15.280Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -24,11 +24,46 @@
   ],
   "items": [
     {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "pubDate": "2026-12-31T01:04:52.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+      "pubDate": "2026-12-30T23:09:50.000Z"
+    },
+    {
+      "source": "The Verge",
+      "sourceHomepage": "https://www.theverge.com",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "pubDate": "2026-12-30T22:59:07.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+      "pubDate": "2026-12-30T22:56:06.000Z"
+    },
+    {
+      "source": "AppleInsider",
+      "sourceHomepage": "https://appleinsider.com",
+      "title": "Rave might stream porn, but a court says it isn't malware",
+      "url": "https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss",
+      "pubDate": "2026-12-30T22:31:30.000Z"
+    },
+    {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
       "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
       "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
-      "pubDate": "2026-12-30T21:44:10.000Z"
+      "pubDate": "2026-12-30T21:43:59.000Z"
     },
     {
       "source": "MacRumors",
@@ -192,13 +227,6 @@
       "pubDate": "2026-12-30T15:20:41.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "Rave might stream porn, but a court says it isn't malware",
-      "url": "https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss",
-      "pubDate": "2026-12-30T15:09:25.000Z"
-    },
-    {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
       "title": "New iPhone 20 Pro leak signals an unexpected size change",
@@ -283,32 +311,11 @@
       "pubDate": "2026-12-30T00:48:39.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
-      "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
-      "pubDate": "2026-12-30T00:14:24.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
       "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
       "pubDate": "2026-12-29T23:24:45.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
-      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
-      "pubDate": "2026-12-29T23:11:35.000Z"
-    },
-    {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-      "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
-      "pubDate": "2026-12-29T23:05:08.000Z"
     },
     {
       "source": "The Verge",
@@ -358,13 +365,6 @@
       "title": "Apple Working on Better Under-Display Camera for iPhone",
       "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/",
       "pubDate": "2026-12-29T17:11:15.000Z"
-    },
-    {
-      "source": "The Verge",
-      "sourceHomepage": "https://www.theverge.com",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "pubDate": "2026-12-29T16:30:00.000Z"
     },
     {
       "source": "MacRumors",
