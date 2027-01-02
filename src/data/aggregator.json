@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:41:58.658Z",
+  "generatedAt": "2027-01-02T06:25:20.382Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Your iPhone Can Show You Where You Went in 2026",
+      "url": "https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/",
+      "pubDate": "2027-01-02T06:00:11.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+      "pubDate": "2027-01-02T04:32:46.000Z"
+    },
     {
       "source": "9to5Mac",
       "sourceHomepage": "https://9to5mac.com",
@@ -290,13 +304,6 @@
       "pubDate": "2026-12-31T20:58:52.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
-      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
-      "pubDate": "2026-12-31T20:27:31.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "What made California storms bad enough to postpone the Rose Parade",
@@ -323,13 +330,6 @@
       "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
       "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/",
       "pubDate": "2026-12-31T18:00:12.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Why You Should Update Your iPhone Software Before the New Year",
-      "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
-      "pubDate": "2026-12-31T17:16:37.000Z"
     },
     {
       "source": "Six Colors",
