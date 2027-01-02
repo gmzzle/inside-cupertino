@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:25:20.382Z",
+  "generatedAt": "2027-01-02T14:31:42.486Z",
   "sources": [
     {
       "name": "9to5Mac",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Top Stories: Apple's 2027 Plans, iPhone Rumors, and More",
+      "url": "https://www.macrumors.com/2027/01/02/top-stories-apple-2027-plans/",
+      "pubDate": "2027-01-02T14:00:12.000Z"
+    },
+    {
+      "source": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com",
+      "title": "Apple New Year deals: MacBook Air $300 off, Series 12 $100 off, Mac Studio all-time low, AirPods, more",
+      "url": "https://9to5mac.com/2027/01/02/apple-new-year-deals-macbook-air-300-off-series-12-100-off-mac-studio-all-time-low-airpods-more/",
+      "pubDate": "2027-01-02T12:21:30.000Z"
+    },
+    {
+      "source": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com",
+      "title": "Gmail Is Losing Two Features This Month: Here's What to Do",
+      "url": "https://www.macrumors.com/2027/01/02/gmail-losing-two-features-this-month/",
+      "pubDate": "2027-01-02T12:00:04.000Z"
+    },
     {
       "source": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com",
@@ -220,13 +241,6 @@
       "pubDate": "2027-01-01T14:17:10.000Z"
     },
     {
-      "source": "AppleInsider",
-      "sourceHomepage": "https://appleinsider.com",
-      "title": "If the rumors are true, Apple's 2027 will be far more exciting than 2026",
-      "url": "https://appleinsider.com/articles/27/01/01/if-the-rumors-are-true-apples-2027-will-be-far-more-exciting-than-2026?utm_source=rss",
-      "pubDate": "2027-01-01T14:06:21.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
@@ -297,13 +311,6 @@
       "pubDate": "2026-12-31T21:25:30.000Z"
     },
     {
-      "source": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com",
-      "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
-      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-      "pubDate": "2026-12-31T20:58:52.000Z"
-    },
-    {
       "source": "The Verge",
       "sourceHomepage": "https://www.theverge.com",
       "title": "What made California storms bad enough to postpone the Rose Parade",
@@ -316,20 +323,6 @@
       "title": "What's on Your Apple Wish List for 2027?",
       "url": "https://www.macrumors.com/guide/2027-apple-wishlist/",
       "pubDate": "2026-12-31T18:57:10.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "Hands-On With Apple's Home Collection Accessories",
-      "url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/",
-      "pubDate": "2026-12-31T18:31:00.000Z"
-    },
-    {
-      "source": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com",
-      "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
-      "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/",
-      "pubDate": "2026-12-31T18:00:12.000Z"
     },
     {
       "source": "Six Colors",
@@ -372,6 +365,13 @@
       "title": "App Report: Looking back, looking forward",
       "url": "https://sixcolors.com/post/2026/12/app-report-looking-back-looking-forward/",
       "pubDate": "2026-12-30T18:00:00.000Z"
+    },
+    {
+      "source": "Six Colors",
+      "sourceHomepage": "https://sixcolors.com",
+      "title": "(Podcast) Designed in California 24: Favorite Commercials (Part 2)",
+      "url": "https://sixcolors.com/podcast/2026/12/designed-in-california-24-favorite-commercials-part-2/",
+      "pubDate": "2026-12-30T10:00:00.000Z"
     }
   ]
 }
